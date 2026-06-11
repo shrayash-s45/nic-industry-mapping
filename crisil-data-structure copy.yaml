@@ -1,0 +1,321 @@
+# CRISIL Research  (crisilresearch.com / "Crisil i360")  —  full website data structure
+# Style mirrors the CMIE industries.yaml: a nested tree with trailing "# …" annotations and ~ leaves,
+# but broadened to the whole site: all product families, their section types, and content-atom types.
+#
+# ADDRESSING PRIMITIVES
+#   serviceTypeId  product family   1=industry  2=company  4=capital-markets  5=economy  26=report-tool  52=city-reality  82=i360-microsite
+#   serviceId      a product/report (numeric, stable) — PRIMARY KEY of a "service"
+#   urlShortName   slug used in SPA routes   e.g. #/industry/{urlShortName}
+#   sectionId      a section/tab/story within a service (appears as :uniqId in routes)
+#   htmlPath       content-file path "{ServiceName}/{newServiceId}_{sectionId}_{nodeId}.htm"
+#
+# ENUMERATION LEGEND   [pub] reachable logged-out · [enumerated] captured via session cookie · [auth] needs session (download phase) · [IP] not yet captured
+# COUNTS  72 industry-list services (serviceTypeId=1) · 1188 sections enumerated (industry_sections.csv) · 198 api endpoints · 176 routes
+# api_base  https://www.crisilresearch.com/cdaindustryservice/api/
+# auth      session cookie (JSESSIONID + sess_map) minted via IIMC MyLoft proxy; CRISIL trusts the SESSION not the live IP.
+#           Direct login is IP-allowlisted (fails off-campus); AppTrana WAF requires full browser headers on every call.
+#           SCOPE: industry-list only (serviceTypeId=1). i360 microsites (82) and report-tools (26) intentionally excluded.
+
+crisil_research:
+
+  content_atom_types:                          # the actual fetchable payloads at the leaves
+    html_story:        ~   # getHtmlContentBySections -> htmlPath .htm   (narrative/report text)
+    excel_table:       ~   # api/excel/downloadFile        -> arraybuffer (data & stats tables)  [PREFERRED]
+    pdf_report:        ~   # api/pdfGenerator/* , *PDFClientSpecific -> binary
+    company_financials: ~  # api/company-research/getAnnualData|getQuarterlyData/{newServiceId}
+    chart_series:      ~   # getGraphData / *ChartData     -> JSON series for charts
+    interactive_tool:  ~   # benchmarking/dashboard tree-grid data (HtmlTreeGridData endpoints)
+
+  economy:                                     # serviceTypeId=5  | nav=Economy  | route #/economy
+    addressing: {list_api: "api/home/getHomePageData [pub]", content_api: "api/economy/* [IP]"}
+    sections:                                  # [IP]
+      eco_view: ~                              # economyEcoview/:uniqId
+      first_cut: ~                             # economyfirstcut/:uniqId
+      insights: ~                              # economyinsights/:uniqId  (+ economyinsighthtml)
+      data_and_stats: ~                        # economydataandstats/:uniqId
+      thought_corner: ~                        # economythoughtcorner/:uniqId
+      monthly_forecast: ~                      # monthlyForecast/:uniqId
+      analyst_video: ~                         # api/economy/economyanalystvideo
+
+  industry:                                    # serviceTypeId=1 (classic) + 82 (i360 microsite)  | nav=Industry
+    addressing:
+      route:        "#/industry/{urlShortName}"
+      list_api:     "api/service/get-industry-sectorwise-services [pub]"   # the sector->service tree below
+      section_tree: "api/industry/getIndustryInfo/{serviceId}/1 [enumerated]"  # returns full 2-level section tree
+      financial:    "api/industry/get-industry-financial-data-and-stats-by-service {sectionId} [auth]"
+      operational:  "api/industry/get-industry-operational-data-and-stats-by-service {sectionId} [auth]"
+      html:         "api/industry/getHtmlContentBySections {sectionId} [auth]"
+    # CONFIRMED section tree (enumerated live across all 72 services via getIndustryInfo/{serviceId}/1).
+    # 2 levels deep, uniform. Numbers = how many of 72 industries carry that leaf. Per-service sectionIds
+    # in captures/industry_sections.csv (1188 rows). stateName in [brackets] = the content/route key.
+    section_tree:                              # [enumerated]
+      outlook:                                 # top folder (72/72)
+        our_view: ~                            # [ourView]          72/72
+        analyst_presentation: ~                # [analystPpt]       72/72  (PDF/PPT)
+        dashboard: ~                           # [dashboard]        68/72
+        results_corner: ~                      # [resultCorner]     56/72
+        monthly_price_forecast: ~              # [monthlyForecast]  26/72  (commodities only)
+        thought_corner: ~                      # [thoughtCorner]     2/72  (rare)
+      industry_overview: ~                     # [IndustryUnderstanding] 70/72
+      event_analysis:                          # top folder (72/72)
+        impact_analysis: ~                     # [impactAnalysis]   72/72
+        latest_news_and_analysis: ~            # [newsAnalysis]     45/72
+      profiles_and_peers:                      # top folder (69/72)
+        company_profiles: ~                    # [companyProfiles]  67/72
+        peer_comparison: ~                     # [peerComparision]  58/72
+      benchmarks: ~                            # [benchmarks]       53/72
+      data_and_statistics:                     # top folder (68/72)
+        operational_data: ~                    # [industryOperationalData] 66/72 -> excel_table
+        financial_data: ~                      # [industryFinancialData]   64/72 -> excel_table
+        ratings_distribution_and_transition: ~ # [ratingCorner]     59/72
+      # specials: tyres adds "Indices" [rawmaterial]; some add "Newsletter_IR" monthly [nbfcReportMonthlyPdf]
+    sectors:                                   # [pub] 17 sectors -> 82 services (serviceTypeId=1)
+      automobiles:                       # sector "Automobiles"
+        automotive_casting: ~                     # id=768 slug=autocast cat=C type=1
+        automotive_components: ~                  # id=2 slug=autocomp cat=A type=1
+        cars_and_utility_vehicles: ~              # id=7 slug=carutilveh cat=A type=1
+        commercial_vehicles: ~                    # id=3 slug=commveh cat=A type=1
+        farm_equipment: ~                         # id=5305 slug=farmequip cat=B type=1
+        tractors: ~                               # id=4 slug=tractors cat=A type=1
+        two_wheelers: ~                           # id=5 slug=twowheelers cat=A type=1
+        tyres: ~                                  # id=6 slug=tyres cat=A type=1
+      chemicals:                       # sector "Chemicals"
+        chlor_alkalies: ~                         # id=11 slug=chloralkalies cat=C type=1
+        commodity_chemicals: ~                    # id=659 slug=commchem cat=C type=1
+        petrochemicals: ~                         # id=27 slug=petrochems cat=A type=1
+      construction_and_capital_goods:                       # sector "Construction & capital goods"
+        construction: ~                           # id=12 slug=construction cat=A type=1
+        construction_equipment: ~                 # id=2540 slug=constructionEqp cat=C type=1
+        power_cables: ~                           # id=762 slug=powercables cat=B type=1
+        power_equipment: ~                        # id=4000 slug=powerEquipment cat=A type=1
+        power_transformers: ~                     # id=684 slug=powertrans cat=B type=1
+        power_transmission_towers: ~              # id=683 slug=powertranstowers cat=B type=1
+      consumption_products_and_services:                       # sector "Consumption products & services"
+        e_commerce: ~                             # id=1100 slug=ecommerce cat=A type=1
+        household_appliances: ~                   # id=559 slug=householdapp cat=A type=1
+      energy:                       # sector "Energy"
+        coal: ~                                   # id=554 slug=coal cat=A type=1
+        crude_oil: ~                              # id=18 slug=crudeoil cat=A type=1
+        natural_gas: ~                            # id=21 slug=naturalgas cat=A type=1
+        oilfield_equipments_and_services: ~       # id=679 slug=oilserv cat=C type=1
+        photovoltaic_cells_and_solar_panels: ~    # id=900 slug=photocellsolar cat=C type=1
+        power: ~                                  # id=31 slug=power cat=A type=1
+        refining_and_marketing: ~                 # id=29 slug=refinemarket cat=A type=1
+        solar_energy: ~                           # id=1696 slug=solarenergy cat=A type=1
+        wind_energy: ~                            # id=1699 slug=windrenew cat=A type=1
+      financials:                       # sector "Financials"
+        banking: ~                                # id=8 slug=banking cat=A type=1
+        microfinance: ~                           # id=1115 slug=microfinance cat=A type=82
+        retail_finance_auto: ~                    # id=560 slug=retailfinauto cat=A type=1
+        retail_finance_housing: ~                 # id=561 slug=retailfinhousing cat=A type=1
+      food_and_beverages:                       # sector "Food & beverages"
+        consumer_foods: ~                         # id=1108 slug=consumerfoods cat=C type=82
+        dairy_and_milk_products: ~                # id=1101 slug=dailymilkprod cat=A type=82
+        distillers_and_brewers: ~                 # id=802 slug=distilbrew cat=A type=1
+        edible_oils: ~                            # id=897 slug=edibleoils cat=C type=1
+        rice: ~                                   # id=1107 slug=rice cat=C type=82
+        sugar: ~                                  # id=38 slug=sugar cat=A type=1
+        tea: ~                                    # id=39 slug=tea cat=C type=1
+      healthcare:                       # sector "Healthcare"
+        biopharmaceuticals: ~                     # id=765 slug=biopharma cat=A type=1
+        bulk_drugs: ~                             # id=767 slug=bulkdrugs cat=A type=1
+        diagnostic_centres: ~                     # id=1103 slug=diagcenter cat=A type=82
+        hospitals: ~                              # id=503 slug=hospitals cat=B type=1
+        pharmaceuticals: ~                        # id=30 slug=pharma cat=A type=1
+      industrials:                       # sector "Industrials"
+        cement: ~                                 # id=10 slug=cement cat=A type=1
+        ceramic_tiles: ~                          # id=896 slug=ceratiles cat=A type=1
+        fertilisers: ~                            # id=19 slug=fertilisers cat=A type=1
+        packaging: ~                              # id=1112 slug=packaging cat=C type=82
+        paper: ~                                  # id=26 slug=paper cat=A type=1
+      infrastructure:                       # sector "Infrastructure"
+        airport_infrastructure: ~                 # id=664 slug=airportinfra cat=C type=1
+        cold_chain: ~                             # id=680 slug=coldchain cat=C type=1
+        container_freight_stations_and_inland_container_depots: ~  # id=682 slug=cfsic cat=C type=1
+        housing: ~                                # id=504 slug=housing cat=A type=1
+        ports: ~                                  # id=665 slug=ports cat=A type=1
+        roads_and_highways: ~                     # id=33 slug=roadshighway cat=A type=1
+        telecom_towers_and_allied_services: ~     # id=681 slug=telecomtowers cat=A type=1
+        warehousing: ~                            # id=691 slug=warehousing cat=A type=1
+      metals:                       # sector "Metals"
+        aluminium: ~                              # id=1 slug=aluminium cat=A type=1
+        copper: ~                                 # id=42 slug=copper cat=C type=1
+        ferro_alloys: ~                           # id=898 slug=ferroalloys cat=A type=1
+        steel_intermediates: ~                    # id=37 slug=steelintermediates cat=A type=1
+        steel_pipes: ~                            # id=773 slug=steelpipes cat=A type=1
+        steel_products: ~                         # id=36 slug=steelprod cat=A type=1
+      nbfc:                       # sector "NBFC"
+        nbfc_report: ~                            # id=1442 slug=NBFCR 1 cat=null type=26
+        nbfc_report_2023: ~                       # id=4102 slug=nbfcReport23 cat=null type=26
+        nbfc_report_2024_25: ~                    # id=5304 slug=nbfcReport24 cat=null type=26
+        nbfc_report_2025_26: ~                    # id=5463 slug=nbfcReport25 cat=null type=26
+      retail_and_other_services:                       # sector "Retail & other services"
+        educational_services: ~                   # id=685 slug=eduserv cat=A type=1
+        gems_and_jewellery: ~                     # id=899 slug=gemsjewel cat=A type=1
+        retailing: ~                              # id=497 slug=retailing cat=A type=1
+      technology_media_and_telecomunication:                       # sector "Technology, media & telecomunication"
+        it_enabled_services: ~                    # id=22 slug=itenableservice cat=B type=1
+        it_services: ~                            # id=35 slug=itservices cat=A type=1
+        media_and_entertainment: ~                # id=555 slug=mediaent cat=B type=1
+        telecom_data_services: ~                  # id=660 slug=teledataserv cat=A type=1
+        telecom_services: ~                       # id=40 slug=telecomserv cat=A type=1
+      textiles:                       # sector "Textiles"
+        cotton_yarn: ~                            # id=17 slug=cottonyarn cat=A type=1
+        man_made_fibres: ~                        # id=23 slug=manfibres cat=C type=1
+        readymade_garments: ~                     # id=505 slug=garments cat=C type=1
+      transportation:                       # sector "Transportation"
+        domestic_freight_transportation_services: ~  # id=566 slug=dfts cat=A type=1
+        shipping: ~                               # id=686 slug=shipping cat=C type=1
+      travel:                       # sector "Travel"
+        airline_services: ~                       # id=564 slug=airlineserv cat=A type=1
+        hotels: ~                                 # id=20 slug=hotesl cat=A type=1
+    i360_microsites:                           # [pub] serviceTypeId=82 (new-format industry microsites)
+      packaging: ~                                # id=1112 slug=packaging cat=C
+      diagnostic_centres: ~                       # id=1103 slug=diagcenter cat=A
+      rice: ~                                     # id=1107 slug=rice cat=C
+      microfinance: ~                             # id=1115 slug=microfinance cat=A
+      consumer_foods: ~                           # id=1108 slug=consumerfoods cat=C
+      dairy_and_milk_products: ~                  # id=1101 slug=dailymilkprod cat=A
+
+  company:                                     # serviceTypeId=2  | nav=Company  | route #/Company , #/CompanyResearch , #/CompanyCCV
+    addressing:
+      landing_api:  "api/company-profile/getCompanyProfileLandingPageData [IP]"
+      annual:       "api/company-research/getAnnualData/{newServiceId} [IP]"
+      quarterly:    "api/company-research/getQuarterlyData/{newServiceId} [IP]"
+      profile:      "api/company-profile/getFinancialDataFromCompanyProfile [IP]"
+      cv:           "api/company-cv/get-company-cv-data [IP]"
+    section_types:                             # [IP]
+      company_profile: ~                       # companyProfile/:uniqId , companyProfileView
+      company_cv: ~                            # CompanyCCV / company-cv
+      annual_financials: ~                     # company-research/getAnnualData
+      quarterly_financials: ~                  # company-research/getQuarterlyData
+      research_story: ~                        # companyResearchStory/:uniqId
+      peer_comparison: ~                       # peerComparison/:uniqId
+
+  markets:                                     # serviceTypeId=4 "Capital markets"  | nav=Markets  | route #/homeMarket
+    addressing: {landing_api: "api/capital-market/getCapitalMarketLandingPageData [IP]"}
+    sections:                                  # [IP]
+      mutual_funds: ~                          # mutualFunds , mutual-Fund/:sectionId
+      mutual_funds_ranking: ~                  # mutualFundsRanking , api/capital-market/getFundsRanking
+      mutual_funds_daily_performance: ~        # mutualFundsdailyPerform , getMutualFundDailyPerformance
+      fund_insight: ~                          # fund-insight/:sectionId , getFundInsight
+      fixed_income: ~                          # fixedIncome/:sectionId , getFixedIncome
+      rate_view: ~                             # api/capital-market/getRateView
+      aif_benchmarks: ~                        # aifBenchmarks/:sectionId
+      archives: ~                              # capitalArchive , getArchives
+
+  irs:                                         # nav=IRS  | route #/homeIRS   (subscription tier; exact content UNCONFIRMED [IP])
+    addressing: {route: "#/homeIRS"}
+    note: "Independent Research Services tier — distinct landing; structure to confirm once authenticated"
+
+  report_tools:                                # serviceTypeId=26 — packaged interactive report products (76 instances)
+
+    nbfc_reports:                              # nbfcReport/{urlShortName}
+      section_types: {summary: ~, sector_outlook: ~, industry_overview: ~, fin_benchmark_tool: ~, operational_benchmark_tool: ~, company_profiles: ~, peer_comparison: ~, impact_analysis: ~, recent_update: ~}  # [IP]
+      instances:                               # [pub]
+        nbfc_report_2022: ~                       # id=3555 slug=nbfcReport22
+        nbfc_report_2023: ~                       # id=4102 slug=nbfcReport23
+        nbfc_report_2016: ~                       # id=1508 slug=nbfcreport
+        nbfc_report_2019: ~                       # id=1922 slug=nbfcReport19
+        nbfc_report_2025_26: ~                    # id=5463 slug=nbfcReport25
+        nbfc_report_2020: ~                       # id=2573 slug=nbfcReport20
+        nbfc_report: ~                            # id=5465 slug=NBFCR 1
+        nbfc_report_2021: ~                       # id=2844 slug=nbfcReport21
+        nbfc_report_2024_25: ~                    # id=5304 slug=nbfcReport24
+
+    sme_reports:                               # smereport/{urlShortName}  (incl. city ClusterScans)
+      section_types: {summary: ~, sector_overview: ~, data_and_stats: ~, fin_benchmarking_tool: ~, operational_benchmarking_tool: ~, revenue_cut_wise_financials: ~, attractiveness_matrix: ~, manufacturing: ~, trading: ~, impact_analysis: ~, news_analysis: ~, methodology: ~}  # [IP]
+      instances:                               # [pub]
+        coimbatore_clusterscan: ~                 # id=1547 slug=cluster-scan-coimbatore
+        rajkot_clusterscan: ~                     # id=1542 slug=cluster-scan-rajkot
+        sme_report_2019: ~                        # id=1843 slug=smeReport19
+        sme_report_2025_26: ~                     # id=5390 slug=smeReport25
+        sme_report_2023: ~                        # id=4025 slug=smeReport23
+        ahmedabad_clusterscan: ~                  # id=1541 slug=cluster-scan-ahmedabad
+        sme_report_2020: ~                        # id=2574 slug=smeReport20
+        sme_report_2024: ~                        # id=5303 slug=smeReport24
+        sme_report: ~                             # id=5466 slug=SMER 1
+        sme_report_2018: ~                        # id=1742 slug=smeReport18
+        sme_report_2016: ~                        # id=1507 slug=smereport
+        sme_news_letter: ~                        # id=1823 slug=smenewsletter
+        sme_report_2021: ~                        # id=2843 slug=smeReport21
+        sme_man_gems_and_jewellery: ~             # id=1761 slug=nbfcReport18
+        hyderabad_clusterscan: ~                  # id=1546 slug=cluster-scan-hyderabad
+        surat_clusterscan: ~                      # id=1543 slug=cluster-scan-surat
+        indore_clusterscan: ~                     # id=1544 slug=cluster-scan-indore
+        sme_report_2022: ~                        # id=3143 slug=smeReport22
+        pune_clusterscan: ~                       # id=1545 slug=cluster-scan-pune
+
+    agriculture_reports:                       # agriReport/{urlShortName}
+      section_types: {summary: ~, operational_data: ~, operational_data_child: ~, crop_profitability: ~, fin_benchmarking_annual: ~, fin_benchmarking_quarterly: ~, operational_benchmarking: ~, agmark_price_and_arrivals: ~, company_profile: ~, impact_analysis: ~, news_based_analysis: ~}  # [IP]
+      agmark_price_arrivals:                   # api/agriPriceNArrival/* — geographic price/arrival data
+        india_wise: ~                          # priceNarrival India
+        state_wise: ~                          # priceNarrivalStateWise/:uniqId
+        district_wise: ~                       # priceNarrivalDistrictWise/:uniqId
+        subregion_wise: ~                      # agmarkSubRegion/:uniqId
+      instances:                               # [pub]
+        agriculture_report_2019: ~                # id=1824 slug=agrirep19
+        agriculture_report_2022: ~                # id=3050 slug=agrireport22
+        agriculture_report_2023: ~                # id=4003 slug=agrireport23
+        agriculture_report_2016: ~                # id=1502 slug=agrireport
+        agriculture_report_2020: ~                # id=2552 slug=agrirep20
+        agriculture_report: ~                     # id=5468 slug=AGCR 1
+        agriculture_report_2025_26: ~             # id=5370 slug=agrireport25
+        agriculture_report_2021: ~                # id=2718 slug=agrirep21
+        agriculture_report_2024: ~                # id=5202 slug=agrireport24
+
+    mtm_monitor_the_markets:                   # MTMHomePage/{urlShortName} — metals & materials price tracking
+      section_types: {dashboard: ~, dashboard_monthly: ~, dashboard_quarterly: ~, dashboard_provisional: ~, raw_material_dashboard: ~, price_deepmine: ~, data_and_stats: ~, insights: ~, decarbonisation: ~}  # [IP]
+      instances:                               # [pub]
+        steel_end_users_ferrous_annual: ~         # id=5487 slug=MTMF 009 1
+        mtm_non_ferrous_aluminium: ~              # id=2703 slug=nonferrous_Aluminium
+        steel_oems_ferrous_annual: ~              # id=5486 slug=MTMF 006 1
+        plastics_monthly: ~                       # id=5493 slug=MTMF 074 1
+        steel_oems_ferrous_quarterly: ~           # id=5485 slug=MTMF 005 1
+        mtm_battery_metals: ~                     # id=3160 slug=batteryMetals
+        mtm_non_ferrous: ~                        # id=2672 slug=mtm_non_ferrous
+        steel_end_users_ferrous_monthly: ~        # id=5488 slug=MTMF 007 1
+        plastics_quarterly: ~                     # id=5492 slug=MTMF 075 1
+        steel_oems_ferrous_monthly: ~             # id=5484 slug=MTMF 004 1
+        steel_end_users_ferrous_quarterly: ~      # id=5489 slug=MTMF 008 1
+        mtm_non_ferrous_copper: ~                 # id=2704 slug=nonferrous_Copper
+        mtm_non_ferrous_lead: ~                   # id=2706 slug=nonferrous_Lead
+        mtm_ferrous: ~                            # id=2671 slug=ferrous
+        mtm_rubber_and_plastics: ~                # id=2845 slug=rubberAndPlastics
+        mtm_non_ferrous_zinc: ~                   # id=2705 slug=nonferrous_Zinc
+
+    specialty_chemicals:                       # SpecialtyChemical/{urlShortName}  (serviceTypeId=26)
+      section_types: {summary: ~, annual_tool: ~, quarterly_tool: ~, company_profile: ~, pdf: ~}  # [IP]
+
+    other:                                     # [pub] misc serviceTypeId=26 products
+      re_plugged: ~                               # id=2999 slug=reDashboard
+      mobile_phones: ~                            # id=1718 slug=mobilePhones
+      smart_cities: ~                             # id=1720 slug=smartCities
+
+  city_reality:                                # serviceTypeId=52 — real-estate research by city  | city-wise-landing/{urlShortName}
+    section_types:                             # [IP]
+      home: ~                                  # get-city-reality-home
+      summary: ~                               # citySummaryNew/:uniqId
+      city_information: ~                      # cityInformation/:uniqId
+      data_and_stats: ~                        # cityRealityDataAndStats/:uniqId
+      rating_corner: ~                         # cityRealityRatingCorner/:uniqId
+      impact_analysis: ~                       # CityImpactAnalysis/:uniqId
+      key_updates: ~                           # get-city-key-update
+      land_deals: ~                            # (section label "Land deals")
+      regulation: ~                            # CityRegulation/:uniqId
+      city_profile: ~                          # CityProfile/:uniqId
+      pdf: ~                                   # getCityRealityPdfData / PDFClientSpecific
+    cities:                                    # [pub] 13 city instances
+      city_reality_pune: ~                        # id=785 slug=crpune
+      city_reality: ~                             # id=5467 slug=CTR 1
+      city_reality_ncr: ~                         # id=784 slug=crncr
+      city_reality_kochi: ~                       # id=781 slug=crkochi
+      city_reality_mumbai: ~                      # id=783 slug=crmumbai
+      city_reality_kolkata: ~                     # id=782 slug=crkolkata
+      city_reality_ahmedabad: ~                   # id=777 slug=cramhedabad
+      city_reality_india: ~                       # id=1527 slug=crindia
+      city_reality_chennai: ~                     # id=779 slug=crchennai
+      city_reality_beyond_mmr: ~                  # id=1191 slug=crmmr
+      city_reality_bengaluru: ~                   # id=778 slug=crbengaluru
+      city_reality_hyderabad: ~                   # id=780 slug=crhyderabad
+      city_reality_chandigarh: ~                  # id=776 slug=crchandigarh

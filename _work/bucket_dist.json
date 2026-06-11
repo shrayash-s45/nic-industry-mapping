@@ -1,0 +1,244 @@
+{
+ "2004": {
+  "A": {
+   "count": 62,
+   "title": "AGRICULTURE, HUNTING AND FORESTRY"
+  },
+  "B": {
+   "count": 9,
+   "title": "FISHING"
+  },
+  "C": {
+   "count": 81,
+   "title": "MINING AND QUARRYING"
+  },
+  "D": {
+   "count": 924,
+   "title": "MANUFACTURING"
+  },
+  "E": {
+   "count": 22,
+   "title": "ELECTRICITY, GAS AND WATER SUPPLY"
+  },
+  "F": {
+   "count": 30,
+   "title": "CONSTRUCTION"
+  },
+  "G": {
+   "count": 175,
+   "title": "WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES, MOTORCYCLES AND PERSONAL AND HOUSEHOLD GOODS"
+  },
+  "H": {
+   "count": 19,
+   "title": "HOTELS AND RESTAURANTS"
+  },
+  "I": {
+   "count": 63,
+   "title": "TRANSPORT , STORAG AND COMMUNICATIONS"
+  },
+  "J": {
+   "count": 40,
+   "title": "FINANCIAL INTERMEDIATION"
+  },
+  "K": {
+   "count": 111,
+   "title": "REAL ESTATE, RENTING AND BUSINESS ACTIVITIES"
+  },
+  "L": {
+   "count": 31,
+   "title": "PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY"
+  },
+  "M": {
+   "count": 30,
+   "title": "EDUCATION"
+  },
+  "N": {
+   "count": 24,
+   "title": "HEALTH AND SOCIAL WORK"
+  },
+  "O": {
+   "count": 80,
+   "title": "OTHER COMMUNITY, SOCIAL AND PERSONAL SERVICE ACTIVITIES"
+  },
+  "P": {
+   "count": 12,
+   "title": "UNDIFFERENTIATED PRODUCTION ACTIVITIES OF PRIVATE HOUSEHOLDS AND ACTIVITIES OF PRIVATE HOUSEHOLDS AS EMPLOYERS"
+  },
+  "Q": {
+   "count": 4,
+   "title": "EXTRA TERRITORIAL ORGANIZATIONS AND BODIES"
+  }
+ },
+ "2008": {
+  "A": {
+   "count": 176,
+   "title": "AGRICULTURE, FORESTY AND FISHING"
+  },
+  "B": {
+   "count": 82,
+   "title": "MINING AND QUARRYING"
+  },
+  "C": {
+   "count": 836,
+   "title": "MANUFACTURING"
+  },
+  "D": {
+   "count": 20,
+   "title": "ELECTRICITY, GAS, STEAM AND AIRCONDITION SUPPLY"
+  },
+  "E": {
+   "count": 29,
+   "title": "WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES"
+  },
+  "F": {
+   "count": 61,
+   "title": "CONSTRUCTION"
+  },
+  "G": {
+   "count": 199,
+   "title": "WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES"
+  },
+  "H": {
+   "count": 86,
+   "title": "TRANAPORT AND STORAGE"
+  },
+  "I": {
+   "count": 32,
+   "title": "ACCOMODATION AND FOOD SERVICE ACTIVITIES"
+  },
+  "J": {
+   "count": 96,
+   "title": "INFORMATION AND COMMUNICATION"
+  },
+  "K": {
+   "count": 52,
+   "title": "FINANCIAL AND INSURANCE ACTIVITIES"
+  },
+  "L": {
+   "count": 7,
+   "title": "REAL ESTATE ACTIVITIES"
+  },
+  "M": {
+   "count": 61,
+   "title": "PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES"
+  },
+  "N": {
+   "count": 93,
+   "title": "ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES"
+  },
+  "O": {
+   "count": 21,
+   "title": "PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY"
+  },
+  "P": {
+   "count": 39,
+   "title": "EDUCATION"
+  },
+  "Q": {
+   "count": 37,
+   "title": "Human health and social work activities"
+  },
+  "R": {
+   "count": 37,
+   "title": "Arts, entertainment and recreation"
+  },
+  "S": {
+   "count": 56,
+   "title": "OTHER SERVICE ACTIVITIES"
+  },
+  "T": {
+   "count": 11,
+   "title": "ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE"
+  },
+  "U": {
+   "count": 4,
+   "title": "ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES"
+  }
+ },
+ "2025": {
+  "A": {
+   "count": 171,
+   "title": "Agriculture, forestry and fishing"
+  },
+  "B": {
+   "count": 85,
+   "title": "Mining and quarrying"
+  },
+  "C": {
+   "count": 979,
+   "title": "Manufacturing"
+  },
+  "D": {
+   "count": 35,
+   "title": "Electricity, gas, steam and air conditioning supply"
+  },
+  "E": {
+   "count": 62,
+   "title": "Water supply; sewerage, waste management and remediation activities"
+  },
+  "F": {
+   "count": 80,
+   "title": "Construction"
+  },
+  "G": {
+   "count": 294,
+   "title": "Wholesale and retail trade"
+  },
+  "H": {
+   "count": 114,
+   "title": "Transportation and storage"
+  },
+  "I": {
+   "count": 52,
+   "title": "Accommodation and food service activities"
+  },
+  "J": {
+   "count": 66,
+   "title": "Publishing of books, newspapers, periodicals and other publishing activities"
+  },
+  "K": {
+   "count": 57,
+   "title": "Telecommunications, computer programming, consultancy, computing infrastructure, and other information service activities"
+  },
+  "L": {
+   "count": 119,
+   "title": "Financial and insurance activities"
+  },
+  "M": {
+   "count": 19,
+   "title": "Real estate activities"
+  },
+  "N": {
+   "count": 109,
+   "title": "Professional, scientific and technical activities"
+  },
+  "O": {
+   "count": 100,
+   "title": "Administrative and support service activities"
+  },
+  "P": {
+   "count": 29,
+   "title": "Public administration and defence; compulsory social security"
+  },
+  "Q": {
+   "count": 59,
+   "title": "Education"
+  },
+  "R": {
+   "count": 85,
+   "title": "Human health and social work activities"
+  },
+  "S": {
+   "count": 72,
+   "title": "Arts, sports and recreation"
+  },
+  "T": {
+   "count": 91,
+   "title": "Other Service Activities"
+  },
+  "U": {
+   "count": 15,
+   "title": "Activities of households as employers; undifferentiated goods- and services- producing activities of households for own use"
+  }
+ }
+}

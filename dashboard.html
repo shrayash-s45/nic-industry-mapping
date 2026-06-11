@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIC ↔ CRISIL Industry Explorer</title>
+<style>
+  :root{
+    --bg:#f5f7fb; --panel:#ffffff; --panel2:#eef1f7; --line:#e3e7f0;
+    --txt:#1b2030; --muted:#697089; --accent:#3b5bdb; --accent2:#7048e8;
+    --direct:#0f9d6f; --related:#2f6bd6; --adjacent:#b5770c; --weak:#6b7290; --none:#d6455d;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:var(--bg);color:var(--txt)}
+  a{color:var(--accent);text-decoration:none}
+  header{position:sticky;top:0;z-index:10;background:linear-gradient(180deg,#ffffff,#f3f5fb);
+         border-bottom:1px solid var(--line);padding:14px 20px;box-shadow:0 1px 2px rgba(20,30,60,.04)}
+  .brand{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .brand h1{font-size:18px;margin:0;font-weight:650;letter-spacing:.2px}
+  .brand .sub{color:var(--muted);font-size:12.5px}
+  .stats{margin-left:auto;color:var(--muted);font-size:12.5px}
+  .stats b{color:var(--txt)}
+  .searchrow{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+  #q{flex:1;min-width:260px;background:var(--panel2);border:1px solid var(--line);color:var(--txt);
+     padding:12px 14px;border-radius:10px;font-size:15px;outline:none}
+  #q:focus{border-color:var(--accent)}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  .chip{background:var(--panel2);border:1px solid var(--line);color:var(--muted);padding:7px 11px;
+        border-radius:20px;cursor:pointer;font-size:12.5px;user-select:none}
+  .chip.active{background:var(--accent);border-color:var(--accent);color:#fff}
+  .chip.tier{font-size:11.5px;padding:5px 9px}
+  main{display:flex;gap:0;align-items:flex-start}
+  aside{width:262px;flex:none;border-right:1px solid var(--line);height:var(--content-h,calc(100vh - 160px));
+        overflow:auto;padding:12px 8px 40px}
+  aside h3{font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);margin:8px 10px}
+  .sector{margin:2px 0}
+  .sector>summary{cursor:pointer;padding:6px 10px;border-radius:8px;font-weight:600;font-size:13px;list-style:none}
+  .sector>summary::-webkit-details-marker{display:none}
+  .sector>summary:hover{background:var(--panel)}
+  .ind{padding:5px 10px 5px 22px;border-radius:7px;cursor:pointer;color:var(--muted);font-size:12.5px;
+       display:flex;justify-content:space-between;gap:8px}
+  .ind:hover{background:var(--panel);color:var(--txt)}
+  .ind.active{background:var(--accent);color:#fff}
+  .ind .n{background:var(--panel2);border-radius:10px;padding:0 7px;font-size:11px;color:var(--muted)}
+  .ind.active .n{background:rgba(255,255,255,.2);color:#fff}
+  section.results{flex:1;padding:14px 18px 60px;height:var(--content-h,calc(100vh - 160px));overflow:auto}
+  .rcount{color:var(--muted);font-size:12.5px;margin:0 2px 12px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px;
+        box-shadow:0 1px 2px rgba(20,30,60,.05)}
+  .card .top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:16px;font-weight:700;color:var(--txt)}
+  .vbadge{font-size:11px;border:1px solid var(--line);color:var(--muted);border-radius:6px;padding:1px 7px}
+  .lvl{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+  .secname{margin-left:auto;font-size:11.5px;color:var(--muted);max-width:45%;text-align:right}
+  .verline{display:flex;gap:12px;align-items:flex-start;padding:8px 0;border-top:1px dashed var(--line);margin-top:8px}
+  .verline:first-of-type{border-top:none;margin-top:6px}
+  .vtag{font-size:11px;color:var(--muted);min-width:42px;font-weight:600;padding-top:2px}
+  .desc{flex:1;color:var(--txt);font-size:13.5px}
+  .ind-block{flex:none;min-width:220px;text-align:right;background:var(--panel2);border:1px solid var(--line);
+             border-radius:9px;padding:7px 10px}
+  .ind-label{font-size:9.5px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);font-weight:700;margin-bottom:2px}
+  .pind{font-weight:650;font-size:14px;color:var(--txt)}
+  .psec{font-size:11.5px;color:var(--muted)}
+  .tier{display:inline-block;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;
+        padding:2px 8px;border-radius:20px;margin-left:6px;vertical-align:middle}
+  .t-direct{background:rgba(39,192,138,.16);color:var(--direct)}
+  .t-related{background:rgba(74,140,255,.16);color:var(--related)}
+  .t-adjacent{background:rgba(224,168,58,.16);color:var(--adjacent)}
+  .t-weak{background:rgba(138,144,178,.16);color:var(--weak)}
+  .t-none{background:rgba(224,85,107,.16);color:var(--none)}
+  .t-rollup,.t-inherited{background:rgba(155,123,255,.14);color:var(--accent2)}
+  .si{margin-top:3px}
+  .si .schip{display:inline-block;font-size:11px;color:var(--muted);background:var(--panel2);
+             border:1px solid var(--line);border-radius:12px;padding:1px 8px;margin:2px 0 0 4px;cursor:pointer}
+  .empty{color:var(--muted);text-align:center;margin-top:80px;font-size:14px}
+  .empty .big{font-size:40px;margin-bottom:10px}
+  mark{background:#ffe9a8;color:inherit;border-radius:3px;padding:0 1px}
+  .pill{font-size:11px;color:var(--muted)}
+  ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:#cfd5e6;border-radius:8px}
+  ::-webkit-scrollbar-track{background:transparent}
+  /* tabs */
+  .tabs{display:flex;gap:5px;margin-top:12px;margin-bottom:-1px}
+  .tab{background:transparent;border:1px solid transparent;border-bottom:none;color:var(--muted);
+       padding:9px 18px;border-radius:9px 9px 0 0;cursor:pointer;font-size:13.5px;font-weight:650}
+  .tab:hover{color:var(--txt)}
+  .tab.active{background:var(--bg);color:var(--accent);border-color:var(--line)}
+  /* graph tab */
+  #view-graph{position:relative;overflow:hidden;height:var(--content-h,calc(100vh - 160px));
+              background:radial-gradient(circle at 30% 15%, #ffffff, #e9edf6)}
+  #gcanvas{display:block;width:100%;height:100%;cursor:grab}
+  #gcanvas:active{cursor:grabbing}
+  .gbar{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:8px;align-items:center;z-index:5;flex-wrap:wrap;pointer-events:none}
+  .gbar>*{pointer-events:auto}
+  .gbar input,.gbar select{background:var(--panel);border:1px solid var(--line);color:var(--txt);padding:8px 11px;border-radius:8px;font-size:13px;outline:none}
+  .gbar input{min-width:230px}
+  .gbtn{background:var(--panel);border:1px solid var(--line);color:var(--txt);min-width:34px;height:34px;border-radius:8px;cursor:pointer;font-size:15px;font-weight:700;padding:0 9px}
+  .gbtn:hover{border-color:var(--accent);color:var(--accent)}
+  .ghint{color:var(--muted);font-size:12px;background:var(--panel);border:1px solid var(--line);padding:8px 11px;border-radius:8px}
+  #gtip{position:absolute;z-index:6;max-width:340px;background:#fff;border:1px solid var(--line);border-radius:10px;
+        padding:9px 12px;box-shadow:0 8px 28px rgba(20,30,60,.18);font-size:12.5px;pointer-events:none;display:none}
+  #gtip .gt-code{font-family:ui-monospace,monospace;font-weight:700;color:var(--txt);font-size:13px}
+  #gtip .gt-ind{font-weight:700}
+  #gtip .gt-d{color:var(--muted);margin-top:3px}
+  #glegend{position:absolute;bottom:12px;left:12px;z-index:5;background:rgba(255,255,255,.94);border:1px solid var(--line);
+           border-radius:10px;padding:9px 11px;font-size:11.5px;max-height:46%;overflow:auto;max-width:240px}
+  #glegend h4{margin:0 0 6px;font-size:10.5px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted)}
+  #glegend .lg{display:flex;align-items:center;gap:7px;margin:3px 0;cursor:pointer;color:var(--txt)}
+  #glegend .lg:hover{color:var(--accent)}
+  #glegend .dot{width:11px;height:11px;border-radius:50%;flex:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>NIC ↔ CRISIL Industry Explorer</h1>
+    <span class="sub">Search a NIC code or a business activity → get the other, plus the most-relevant CRISIL industry.</span>
+    <span class="stats" id="stats"></span>
+  </div>
+  <div class="tabs">
+    <button class="tab active" data-tab="search">🔎 Search</button>
+    <button class="tab" data-tab="graph">🕸 Graph</button>
+  </div>
+  <div class="searchrow search-only">
+    <input id="q" placeholder="Search NIC code (e.g. 2394) or business activity (e.g. cement, motor vehicles, banking)…" autofocus>
+    <div class="chips" id="verchips">
+      <span class="chip" data-ver="2025">NIC-2025</span>
+      <span class="chip" data-ver="2008">NIC-2008</span>
+      <span class="chip" data-ver="2004">NIC-2004</span>
+    </div>
+  </div>
+  <div class="searchrow search-only">
+    <div class="chips" id="tierchips">
+      <span class="pill" style="align-self:center">relevance:</span>
+      <span class="chip tier" data-tier="direct">direct</span>
+      <span class="chip tier" data-tier="related">related</span>
+      <span class="chip tier" data-tier="adjacent">adjacent</span>
+      <span class="chip tier" data-tier="weak">weak</span>
+      <span class="chip" id="clearf" style="margin-left:6px">clear filters</span>
+    </div>
+  </div>
+</header>
+<main id="view-search">
+  <aside id="browser"><h3>Browse CRISIL industries</h3><div id="sectors"></div></aside>
+  <section class="results">
+    <div class="rcount" id="rcount"></div>
+    <div id="list"></div>
+  </section>
+</main>
+
+<section id="view-graph" style="display:none">
+  <div class="gbar">
+    <input id="gsearch" placeholder="Focus an industry or NIC code (e.g. cement, 2394)…">
+    <button class="gbtn" id="gzin" title="Zoom in">+</button>
+    <button class="gbtn" id="gzout" title="Zoom out">−</button>
+    <button class="gbtn" id="gfit" title="Fit / reset view">⤢</button>
+    <button class="gbtn" id="gcollapse" title="Collapse all NIC codes" style="width:auto">collapse codes</button>
+    <span class="ghint">Click an <b>industry</b> to reveal its NIC codes · drag nodes · scroll to zoom · hover for details</span>
+  </div>
+  <canvas id="gcanvas"></canvas>
+  <div id="gtip"></div>
+  <div id="glegend"></div>
+</section>
+
+<script src="dashboard_data.js"></script>
+<script>
+const R = window.NIC_RECORDS, IND = window.CRISIL_INDUSTRIES, SEC = window.CRISIL_SECTORS, ST = window.NIC_STATS;
+const state = { q:'', vers:new Set(), tiers:new Set(), industry:null };
+
+// stats line
+document.getElementById('stats').innerHTML =
+  `<b>${ST.codes.toLocaleString()}</b> NIC codes · <b>${ST.total.toLocaleString()}</b> version-rows · `+
+  `<b>${ST.pct}%</b> mapped · <b>${ST.industries}</b> industries / ${ST.sectors} sectors`;
+
+// group records by code
+const byCode = new Map();
+for (const r of R){ if(!byCode.has(r.c)) byCode.set(r.c, []); byCode.get(r.c).push(r); }
+for (const [,rs] of byCode) rs.sort((a,b)=>b.v.localeCompare(a.v)); // 2025 first
+// precompute weighted search fields per code (industry > description > section)
+const SI = new Map();
+for (const [c,rs] of byCode){
+  let prim='', sec='', desc='', secn='';
+  for (const r of rs){
+    const I=IND[r.pi];
+    prim += ' ' + (I ? I.name+' '+r.pi+' '+I.sectorName : r.pi);
+    (r.si||[]).forEach(s=>{ const J=IND[s]; sec += ' ' + (J ? J.name+' '+s : s); });
+    desc += ' ' + r.d; secn += ' ' + (r.s||'');
+  }
+  prim=prim.toLowerCase(); sec=sec.toLowerCase(); desc=desc.toLowerCase(); secn=secn.toLowerCase();
+  SI.set(c, {prim, sec, desc, secn, all:(c+' '+prim+' '+sec+' '+desc+' '+secn)});
+}
+const codeCount = new Map(); // industry -> #codes (for sidebar counts)
+for (const [c,rs] of byCode){ const s=new Set(); rs.forEach(r=>s.add(r.pi)); s.forEach(i=>codeCount.set(i,(codeCount.get(i)||0)+1)); }
+
+// build sidebar
+const sectorsEl = document.getElementById('sectors');
+for (const [sk, sv] of Object.entries(SEC)){
+  const d = document.createElement('details'); d.className='sector';
+  const tot = sv.industries.reduce((n,i)=>n+(codeCount.get(i)||0),0);
+  d.innerHTML = `<summary>${sv.name} <span class="pill">· ${tot}</span></summary>`;
+  for (const ind of sv.industries){
+    const row = document.createElement('div'); row.className='ind'; row.dataset.ind=ind;
+    row.innerHTML = `<span>${IND[ind].name}</span><span class="n">${codeCount.get(ind)||0}</span>`;
+    row.onclick = ()=>{ state.industry = state.industry===ind?null:ind; state.q=''; document.getElementById('q').value=''; render(); };
+    d.appendChild(row);
+  }
+  sectorsEl.appendChild(d);
+}
+
+// chips
+document.querySelectorAll('#verchips .chip').forEach(ch=>ch.onclick=()=>{
+  const v=ch.dataset.ver; state.vers.has(v)?state.vers.delete(v):state.vers.add(v); ch.classList.toggle('active'); render(); });
+document.querySelectorAll('#tierchips .chip.tier').forEach(ch=>ch.onclick=()=>{
+  const t=ch.dataset.tier; state.tiers.has(t)?state.tiers.delete(t):state.tiers.add(t); ch.classList.toggle('active'); render(); });
+document.getElementById('clearf').onclick=()=>{
+  state.vers.clear(); state.tiers.clear(); state.industry=null;
+  document.querySelectorAll('.chip.active').forEach(c=>c.classList.remove('active')); render(); };
+
+// search input (debounced)
+let tmr; const qEl=document.getElementById('q');
+qEl.oninput=()=>{ clearTimeout(tmr); tmr=setTimeout(()=>{ state.q=qEl.value.trim(); state.industry=null; render(); },120); };
+
+function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
+function hi(text, toks){ let t=esc(text); for(const tk of toks){ if(tk.length<2)continue;
+  t=t.replace(new RegExp('('+tk.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>'); } return t; }
+
+function scoreCode(code, toks, isNum, qfull){
+  const f=SI.get(code);
+  if(isNum){ if(code===state.q) return 100000; if(code.startsWith(state.q)) return 90000-code.length*100;
+             if(f.all.includes(state.q)) return 300; return -1; }
+  for(const tk of toks){ if(!f.all.includes(tk)) return -1; }   // AND-match gate
+  let s=0;
+  for(const tk of toks){
+    if(f.prim.includes(tk)) s+=200; else if(f.sec.includes(tk)) s+=80;
+    if(f.desc.includes(tk)) s += f.desc.indexOf(tk)<28 ? 70 : 35;
+    if(f.secn.includes(tk)) s+=8;
+    if(code.startsWith(tk)) s+=400;
+  }
+  if(f.prim.includes(qfull)) s+=320;     // whole-query matches an industry name
+  if(f.desc.includes(qfull)) s+=140;     // whole-query phrase in a description
+  return s;
+}
+
+function passFilters(rs){
+  return rs.filter(r=>{
+    if(state.vers.size && !state.vers.has(r.v)) return false;
+    if(state.tiers.size && !state.tiers.has(r.t)) return false;
+    if(state.industry && r.pi!==state.industry && !(r.si||[]).includes(state.industry)) return false;
+    return true;
+  });
+}
+
+function render(){
+  const list=document.getElementById('list'), rc=document.getElementById('rcount');
+  document.querySelectorAll('.ind').forEach(e=>e.classList.toggle('active', e.dataset.ind===state.industry));
+  let codes;
+  const toks = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+  const isNum = /^\d+$/.test(state.q);
+  if(state.industry && !state.q){
+    codes = [...byCode.keys()].filter(c=>byCode.get(c).some(r=>r.pi===state.industry||(r.si||[]).includes(state.industry)));
+    codes.sort((a,b)=>a.localeCompare(b));
+  } else if(!state.q){
+    rc.textContent='';
+    list.innerHTML=`<div class="empty"><div class="big">🔎</div>Type a <b>NIC code</b> or a <b>business activity</b> above,<br>or pick a CRISIL industry on the left to see every NIC code mapped to it.</div>`;
+    return;
+  } else {
+    const scored=[];
+    const qf=state.q.toLowerCase();
+    for(const c of byCode.keys()){ const sc=scoreCode(c,toks,isNum,qf); if(sc>=0) scored.push([c,sc]); }
+    scored.sort((a,b)=> b[1]-a[1] || a[0].localeCompare(b[0]));
+    codes=scored.map(x=>x[0]);
+  }
+  // apply filters at record level; drop codes with no surviving rows
+  const out=[];
+  for(const c of codes){ const rs=passFilters(byCode.get(c)); if(rs.length) out.push([c,rs]); }
+  const LIM=400, shown=out.slice(0,LIM);
+  rc.innerHTML = state.industry && !state.q
+    ? `<b>${out.length}</b> NIC codes mapped to <b>${IND[state.industry].name}</b>${out.length>LIM?` (showing ${LIM})`:''}`
+    : `<b>${out.length}</b> match${out.length===1?'':'es'}${out.length>LIM?` (showing first ${LIM})`:''}`;
+  if(!out.length){ list.innerHTML=`<div class="empty">No matches. Try fewer words or a different term.</div>`; return; }
+  list.innerHTML = shown.map(([c,rs])=>card(c,rs,toks,isNum)).join('');
+  // wire secondary/industry chips
+  list.querySelectorAll('[data-jump]').forEach(el=>el.onclick=()=>{
+    state.industry=el.dataset.jump; state.q=''; qEl.value=''; render();
+    document.querySelector('section.results').scrollTop=0;
+  });
+}
+
+function tierTag(t){ return `<span class="tier t-${t}">${t}</span>`; }
+function indBlock(r){
+  if(r.pi==='none') return `<div class="ind-block"><div class="ind-label">CRISIL Industry</div>`+
+     `<div class="pind" style="color:var(--weak)">— out of coverage ${tierTag('none')}</div></div>`;
+  const si=(r.si||[]).filter(s=>s&&s!=='none').map(s=>`<span class="schip" data-jump="${s}">${IND[s]?IND[s].name:s}</span>`).join('');
+  return `<div class="ind-block">
+     <div class="ind-label">CRISIL Industry</div>
+     <div class="pind"><span data-jump="${r.pi}" style="cursor:pointer">${IND[r.pi]?IND[r.pi].name:r.pi}</span> ${tierTag(r.t)}</div>
+     <div class="psec">${IND[r.pi]?IND[r.pi].sectorName:''} sector</div>
+     ${si?`<div class="si"><span class="ind-label" style="margin:4px 0 0">also relevant</span> ${si}</div>`:''}</div>`;
+}
+function card(code, rs, toks, isNum){
+  const sec = rs[0].s || '';
+  const head = `<div class="top"><span class="code">${isNum?hi(code,[state.q]):code}</span>`+
+    rs.map(r=>`<span class="vbadge">NIC-${r.v}</span>`).join('')+
+    `<span class="secname">${esc(sec)}</span></div>`;
+  const lines = rs.map(r=>`<div class="verline"><span class="vtag">${r.v}</span>`+
+     `<span class="desc">${isNum?esc(r.d):hi(r.d,toks)} <span class="lvl">· ${({cla:'class',sub:'sub-class',gro:'group',div:'division'}[r.l]||r.l)}</span></span>`+
+     indBlock(r)+`</div>`).join('');
+  return `<div class="card">${head}${lines}</div>`;
+}
+render();
+</script>
+
+<script>
+/* ---------- layout height + tab switching ---------- */
+const headerEl = document.querySelector('header');
+function setContentH(){
+  document.documentElement.style.setProperty('--content-h', (window.innerHeight - headerEl.offsetHeight) + 'px');
+}
+setContentH(); window.addEventListener('resize', ()=>{ setContentH(); if(graphReady) GR.resize(); });
+
+let graphReady = false;
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
+  t.classList.add('active');
+  const g = t.dataset.tab==='graph';
+  document.querySelectorAll('.search-only').forEach(e=>e.style.display = g?'none':'');
+  document.getElementById('view-search').style.display = g?'none':'flex';
+  document.getElementById('view-graph').style.display = g?'block':'none';
+  setContentH();
+  if(g){ if(!graphReady){ GR.init(); graphReady=true; } GR.resize(); GR.focusReset(); }
+});
+
+/* ---------- force-directed graph: NIC codes <-> CRISIL industries ---------- */
+const GR = (function(){
+  let cv, ctx, tip, W=800, H=600, dpr=1;
+  let tx=0, ty=0, scale=0.85;
+  let nodes=[], links=[], byNid=new Map(), expanded=new Set();
+  let hover=null, drag=null, panning=false, downX=0, downY=0, moved=false, raf=null, alpha=0;
+  const PAL=['#e8590c','#1971c2','#2f9e44','#9c36b5','#c2255c','#0c8599','#f08c00','#5f3dc4',
+             '#37b24d','#1098ad','#d6336c','#4263eb','#74b816','#ae3ec9','#0ca678','#e67700'];
+  const sectorList=Object.keys(SEC), scolor={};
+  sectorList.forEach((s,i)=>scolor[s]=PAL[i%PAL.length]);
+  const indCodes=new Map();           // industry -> [{c,v,d,l,t}], primary of latest version
+  for(const [c,rs] of byCode){ const r=rs[0]; if(r.pi==='none')continue;
+    (indCodes.get(r.pi)||indCodes.set(r.pi,[]).get(r.pi)).push({c,v:r.v,d:r.d,l:r.l,t:r.t}); }
+  for(const [,a] of indCodes) a.sort((x,y)=>(x.l==='cla'?0:1)-(y.l==='cla'?0:1)||x.c.localeCompare(y.c));
+  const CAP=42;
+
+  function add(n){ n.x=n.x??(W/2+(Math.random()-.5)*260); n.y=n.y??(H/2+(Math.random()-.5)*260);
+                  n.vx=0; n.vy=0; nodes.push(n); byNid.set(n.id,n); return n; }
+  function rebuildLinks(){
+    links=[];
+    for(const [ik,iv] of Object.entries(IND)) if(byNid.has('i:'+ik)) links.push({a:'s:'+iv.sector,b:'i:'+ik});
+    for(const ik of expanded) for(const n of nodes) if(n.type==='code'&&n.ind===ik) links.push({a:'i:'+ik,b:n.id});
+  }
+  function buildBase(){
+    nodes=[]; byNid.clear(); expanded.clear();
+    for(const s of sectorList) add({id:'s:'+s,type:'sector',label:SEC[s].name,sector:s,r:16});
+    for(const [ik,iv] of Object.entries(IND)){
+      const n=(indCodes.get(ik)||[]).length;
+      add({id:'i:'+ik,type:'industry',ind:ik,label:iv.name,sector:iv.sector,n,r:7+Math.min(15,Math.sqrt(n))});
+    }
+    rebuildLinks(); alpha=1;
+  }
+  function expand(ik){
+    if(expanded.has(ik)||!byNid.has('i:'+ik)) return;
+    expanded.add(ik);
+    const hub=byNid.get('i:'+ik), arr=indCodes.get(ik)||[];
+    arr.slice(0,CAP).forEach(cc=>{
+      const id='c:'+ik+':'+cc.c+':'+cc.v;
+      if(!byNid.has(id)) add({id,type:'code',ind:ik,code:cc.c,ver:cc.v,desc:cc.d,lvl:cc.l,tier:cc.t,
+        sector:IND[ik].sector,r:4.2,x:hub.x+(Math.random()-.5)*90,y:hub.y+(Math.random()-.5)*90});
+    });
+    hub.more=Math.max(0,arr.length-CAP);
+    rebuildLinks(); alpha=1;
+  }
+  function collapse(ik){
+    expanded.delete(ik);
+    nodes=nodes.filter(n=>!(n.type==='code'&&n.ind===ik));
+    byNid.clear(); nodes.forEach(n=>byNid.set(n.id,n));
+    const hub=byNid.get('i:'+ik); if(hub) hub.more=0;
+    rebuildLinks(); alpha=1;
+  }
+
+  function tick(){
+    if(alpha<0.004) return; alpha*=0.986;
+    const cx=W/2, cy=H/2, n=nodes.length;
+    for(let i=0;i<n;i++){ const a=nodes[i];
+      for(let j=i+1;j<n;j++){ const b=nodes[j];
+        let dx=a.x-b.x, dy=a.y-b.y, d2=dx*dx+dy*dy+0.01;
+        if(d2>140000) continue;
+        const d=Math.sqrt(d2), rep=((a.type==='code'&&b.type==='code')?220:1700)/d2;
+        const fx=dx/d*rep, fy=dy/d*rep; a.vx+=fx;a.vy+=fy;b.vx-=fx;b.vy-=fy;
+      }
+      a.vx+=(cx-a.x)*0.0016; a.vy+=(cy-a.y)*0.0016;
+    }
+    for(const L of links){ const a=byNid.get(L.a), b=byNid.get(L.b); if(!a||!b)continue;
+      let dx=b.x-a.x, dy=b.y-a.y, d=Math.sqrt(dx*dx+dy*dy)+0.01;
+      const tgt=(a.type==='sector'||b.type==='sector')?110:54, f=(d-tgt)*0.022;
+      const fx=dx/d*f, fy=dy/d*f; a.vx+=fx;a.vy+=fy;b.vx-=fx;b.vy-=fy;
+    }
+    const dt=Math.min(1,alpha+0.35);
+    for(const nd of nodes){ if(nd===drag){nd.vx=0;nd.vy=0;continue;}
+      nd.vx*=0.85; nd.vy*=0.85; nd.x+=nd.vx*dt; nd.y+=nd.vy*dt; }
+  }
+  function lighten(hex){ const c=parseInt(hex.slice(1),16); const r=(c>>16)+90,g=((c>>8)&255)+90,b=(c&255)+90;
+    return 'rgb('+Math.min(255,r)+','+Math.min(255,g)+','+Math.min(255,b)+')'; }
+  function draw(){
+    ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
+    ctx.translate(tx,ty); ctx.scale(scale,scale);
+    ctx.lineWidth=1/scale; ctx.strokeStyle='rgba(120,130,160,0.22)'; ctx.beginPath();
+    for(const L of links){ const a=byNid.get(L.a),b=byNid.get(L.b); if(!a||!b)continue; ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); }
+    ctx.stroke();
+    for(const nd of nodes){
+      ctx.beginPath(); ctx.arc(nd.x,nd.y,nd.r,0,6.2832);
+      ctx.fillStyle = nd.type==='code'?lighten(scolor[nd.sector]):scolor[nd.sector]; ctx.fill();
+      if(nd===hover){ ctx.lineWidth=2.5/scale; ctx.strokeStyle='#1b2030'; ctx.stroke(); }
+      else if(nd.type!=='code'){ ctx.lineWidth=1.5/scale; ctx.strokeStyle='#fff'; ctx.stroke(); }
+    }
+    ctx.fillStyle='#1b2030'; ctx.textBaseline='middle';
+    for(const nd of nodes){ if(nd.type==='sector'){ ctx.font='700 '+(13/scale)+'px -apple-system,sans-serif';
+      ctx.fillText(nd.label, nd.x+nd.r+4/scale, nd.y); } }
+    if(scale>0.5) for(const nd of nodes){ if(nd.type==='industry'){ ctx.font=(10.5/scale)+'px -apple-system,sans-serif';
+      ctx.fillStyle='#3b4256'; ctx.fillText(nd.label+(nd.more?' (+'+nd.more+')':''), nd.x+nd.r+3/scale, nd.y); } }
+    if(scale>1.25) for(const nd of nodes){ if(nd.type==='code'){ ctx.font=(8.5/scale)+'px ui-monospace,monospace';
+      ctx.fillStyle='#566677'; ctx.fillText(nd.code, nd.x+nd.r+2/scale, nd.y); } }
+  }
+  function frame(){ tick(); draw(); raf=requestAnimationFrame(frame); }
+
+  function toWorld(mx,my){ return {x:(mx-tx)/scale, y:(my-ty)/scale}; }
+  function pick(mx,my){ const w=toWorld(mx,my); let best=null,bd=1e9;
+    for(const nd of nodes){ const dx=nd.x-w.x,dy=nd.y-w.y,d=Math.sqrt(dx*dx+dy*dy); const rr=nd.r+6/scale;
+      if(d<rr && d<bd){bd=d;best=nd;} } return best; }
+  function showTip(nd,mx,my){
+    if(!nd){ tip.style.display='none'; return; }
+    let html;
+    if(nd.type==='code') html='<div class="gt-code">'+nd.code+' · NIC-'+nd.ver+'</div>'+
+      '<div class="gt-d">'+nd.desc+'</div><div style="margin-top:4px">→ <span class="gt-ind" style="color:'+
+      scolor[nd.sector]+'">'+IND[nd.ind].name+'</span> · '+nd.tier+'</div>';
+    else if(nd.type==='industry') html='<div class="gt-ind" style="color:'+scolor[nd.sector]+'">'+nd.label+'</div>'+
+      '<div class="gt-d">'+IND[nd.ind].sectorName+' sector · '+nd.n+' NIC codes</div>'+
+      '<div style="margin-top:3px;color:var(--muted)">click to '+(expanded.has(nd.ind)?'hide':'show')+' codes</div>';
+    else html='<div class="gt-ind" style="color:'+scolor[nd.sector]+'">'+nd.label+'</div><div class="gt-d">sector</div>';
+    tip.innerHTML=html; tip.style.display='block';
+    const r=cv.getBoundingClientRect(); let x=mx+14, y=my+14;
+    if(x+330>r.width) x=mx-330; tip.style.left=x+'px'; tip.style.top=y+'px';
+  }
+  function focusNode(nd,z){ if(!nd)return; scale=z||1.3; tx=W/2-nd.x*scale; ty=H/2-nd.y*scale; hover=nd; alpha=Math.max(alpha,0.15); }
+
+  function bind(){
+    cv.addEventListener('mousedown',e=>{ const r=cv.getBoundingClientRect(); downX=e.clientX-r.left; downY=e.clientY-r.top; moved=false;
+      const nd=pick(downX,downY); if(nd){drag=nd;} else {panning=true;} });
+    window.addEventListener('mousemove',e=>{ const r=cv.getBoundingClientRect(); const mx=e.clientX-r.left,my=e.clientY-r.top;
+      if(Math.abs(mx-downX)+Math.abs(my-downY)>4) moved=true;
+      if(drag){ const w=toWorld(mx,my); drag.x=w.x; drag.y=w.y; drag.vx=0;drag.vy=0; alpha=Math.max(alpha,0.3); }
+      else if(panning){ tx+=(mx-downX); ty+=(my-downY); downX=mx; downY=my; }
+      else { const nd=pick(mx,my); hover=nd; showTip(nd,mx,my); } });
+    window.addEventListener('mouseup',e=>{
+      if(!moved && (drag||true)){ const r=cv.getBoundingClientRect(); const nd=pick(e.clientX-r.left,e.clientY-r.top);
+        if(nd&&nd.type==='industry'){ expanded.has(nd.ind)?collapse(nd.ind):expand(nd.ind); }
+        else if(nd&&nd.type==='sector'){ focusNode(nd,0.95); } }
+      drag=null; panning=false; });
+    cv.addEventListener('wheel',e=>{ e.preventDefault(); const r=cv.getBoundingClientRect(); const mx=e.clientX-r.left,my=e.clientY-r.top;
+      const f=e.deltaY<0?1.12:0.89, ns=Math.max(0.2,Math.min(4,scale*f));
+      tx=mx-(mx-tx)*(ns/scale); ty=my-(my-ty)*(ns/scale); scale=ns; },{passive:false});
+  }
+  function legend(){ const el=document.getElementById('glegend');
+    el.innerHTML='<h4>Sectors</h4>'+sectorList.map(s=>'<div class="lg" data-s="'+s+'"><span class="dot" style="background:'+
+      scolor[s]+'"></span>'+SEC[s].name+'</div>').join('');
+    el.querySelectorAll('.lg').forEach(d=>d.onclick=()=>{ const nd=byNid.get('s:'+d.dataset.s); focusNode(nd,0.95); }); }
+
+  return {
+    init(){ cv=document.getElementById('gcanvas'); ctx=cv.getContext('2d'); tip=document.getElementById('gtip');
+      this.resize(); buildBase(); legend(); bind(); cancelAnimationFrame(raf); frame();
+      document.getElementById('gzin').onclick=()=>{scale=Math.min(4,scale*1.2);};
+      document.getElementById('gzout').onclick=()=>{scale=Math.max(0.2,scale*0.83);};
+      document.getElementById('gfit').onclick=()=>this.focusReset();
+      document.getElementById('gcollapse').onclick=()=>{ [...expanded].forEach(collapse); };
+      const gs=document.getElementById('gsearch');
+      gs.oninput=()=>{ const q=gs.value.trim().toLowerCase(); if(!q)return;
+        // industry match
+        let hit=Object.entries(IND).find(([k,v])=>v.name.toLowerCase().includes(q)||k.includes(q));
+        if(hit){ expand(hit[0]); focusNode(byNid.get('i:'+hit[0]),1.0); return; }
+        // code match
+        if(/^[0-9]+$/.test(q)){ const rs=byCode.get(q); if(rs){ const ik=rs[0].pi; if(ik!=='none'){ expand(ik);
+          const cn=byNid.get('c:'+ik+':'+q+':'+rs[0].v)||byNid.get('i:'+ik); focusNode(cn,1.5);} } } };
+    },
+    resize(){ dpr=window.devicePixelRatio||1; W=cv.clientWidth; H=cv.clientHeight;
+      cv.width=W*dpr; cv.height=H*dpr; },
+    focusReset(){ scale=0.85; tx=0; ty=0;
+      // center the cloud
+      let mnx=1e9,mny=1e9,mxx=-1e9,mxy=-1e9; for(const n of nodes){mnx=Math.min(mnx,n.x);mny=Math.min(mny,n.y);mxx=Math.max(mxx,n.x);mxy=Math.max(mxy,n.y);}
+      if(isFinite(mnx)){ const gw=mxx-mnx+120, gh=mxy-mny+120; scale=Math.max(0.3,Math.min(1.1,Math.min(W/gw,H/gh)));
+        tx=W/2-((mnx+mxx)/2)*scale; ty=H/2-((mny+mxy)/2)*scale; } alpha=Math.max(alpha,0.1); },
+  };
+})();
+</script>
+</body>
+</html>

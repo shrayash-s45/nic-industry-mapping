@@ -1,0 +1,652 @@
+{
+ "sectors": [
+  "automobiles",
+  "chemicals",
+  "construction_and_capital_goods",
+  "consumption_products_and_services",
+  "energy",
+  "financials",
+  "food_and_beverages",
+  "healthcare",
+  "industrials",
+  "infrastructure",
+  "metals",
+  "retail_and_other_services",
+  "technology_media_and_telecomunication",
+  "textiles",
+  "transportation",
+  "travel"
+ ],
+ "industries": [
+  {
+   "industry": "automotive_casting",
+   "sector": "automobiles",
+   "id": 768,
+   "slug": "autocast",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "automotive_components",
+   "sector": "automobiles",
+   "id": 2,
+   "slug": "autocomp",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "cars_and_utility_vehicles",
+   "sector": "automobiles",
+   "id": 7,
+   "slug": "carutilveh",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "commercial_vehicles",
+   "sector": "automobiles",
+   "id": 3,
+   "slug": "commveh",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "farm_equipment",
+   "sector": "automobiles",
+   "id": 5305,
+   "slug": "farmequip",
+   "cat": "B",
+   "type": 1
+  },
+  {
+   "industry": "tractors",
+   "sector": "automobiles",
+   "id": 4,
+   "slug": "tractors",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "two_wheelers",
+   "sector": "automobiles",
+   "id": 5,
+   "slug": "twowheelers",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "tyres",
+   "sector": "automobiles",
+   "id": 6,
+   "slug": "tyres",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "chlor_alkalies",
+   "sector": "chemicals",
+   "id": 11,
+   "slug": "chloralkalies",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "commodity_chemicals",
+   "sector": "chemicals",
+   "id": 659,
+   "slug": "commchem",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "petrochemicals",
+   "sector": "chemicals",
+   "id": 27,
+   "slug": "petrochems",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "construction",
+   "sector": "construction_and_capital_goods",
+   "id": 12,
+   "slug": "construction",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "construction_equipment",
+   "sector": "construction_and_capital_goods",
+   "id": 2540,
+   "slug": "constructionEqp",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "power_cables",
+   "sector": "construction_and_capital_goods",
+   "id": 762,
+   "slug": "powercables",
+   "cat": "B",
+   "type": 1
+  },
+  {
+   "industry": "power_equipment",
+   "sector": "construction_and_capital_goods",
+   "id": 4000,
+   "slug": "powerEquipment",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "power_transformers",
+   "sector": "construction_and_capital_goods",
+   "id": 684,
+   "slug": "powertrans",
+   "cat": "B",
+   "type": 1
+  },
+  {
+   "industry": "power_transmission_towers",
+   "sector": "construction_and_capital_goods",
+   "id": 683,
+   "slug": "powertranstowers",
+   "cat": "B",
+   "type": 1
+  },
+  {
+   "industry": "e_commerce",
+   "sector": "consumption_products_and_services",
+   "id": 1100,
+   "slug": "ecommerce",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "household_appliances",
+   "sector": "consumption_products_and_services",
+   "id": 559,
+   "slug": "householdapp",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "coal",
+   "sector": "energy",
+   "id": 554,
+   "slug": "coal",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "crude_oil",
+   "sector": "energy",
+   "id": 18,
+   "slug": "crudeoil",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "natural_gas",
+   "sector": "energy",
+   "id": 21,
+   "slug": "naturalgas",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "oilfield_equipments_and_services",
+   "sector": "energy",
+   "id": 679,
+   "slug": "oilserv",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "photovoltaic_cells_and_solar_panels",
+   "sector": "energy",
+   "id": 900,
+   "slug": "photocellsolar",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "power",
+   "sector": "energy",
+   "id": 31,
+   "slug": "power",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "refining_and_marketing",
+   "sector": "energy",
+   "id": 29,
+   "slug": "refinemarket",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "solar_energy",
+   "sector": "energy",
+   "id": 1696,
+   "slug": "solarenergy",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "wind_energy",
+   "sector": "energy",
+   "id": 1699,
+   "slug": "windrenew",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "banking",
+   "sector": "financials",
+   "id": 8,
+   "slug": "banking",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "microfinance",
+   "sector": "financials",
+   "id": 1115,
+   "slug": "microfinance",
+   "cat": "A",
+   "type": 82
+  },
+  {
+   "industry": "retail_finance_auto",
+   "sector": "financials",
+   "id": 560,
+   "slug": "retailfinauto",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "retail_finance_housing",
+   "sector": "financials",
+   "id": 561,
+   "slug": "retailfinhousing",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "consumer_foods",
+   "sector": "food_and_beverages",
+   "id": 1108,
+   "slug": "consumerfoods",
+   "cat": "C",
+   "type": 82
+  },
+  {
+   "industry": "dairy_and_milk_products",
+   "sector": "food_and_beverages",
+   "id": 1101,
+   "slug": "dailymilkprod",
+   "cat": "A",
+   "type": 82
+  },
+  {
+   "industry": "distillers_and_brewers",
+   "sector": "food_and_beverages",
+   "id": 802,
+   "slug": "distilbrew",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "edible_oils",
+   "sector": "food_and_beverages",
+   "id": 897,
+   "slug": "edibleoils",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "rice",
+   "sector": "food_and_beverages",
+   "id": 1107,
+   "slug": "rice",
+   "cat": "C",
+   "type": 82
+  },
+  {
+   "industry": "sugar",
+   "sector": "food_and_beverages",
+   "id": 38,
+   "slug": "sugar",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "tea",
+   "sector": "food_and_beverages",
+   "id": 39,
+   "slug": "tea",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "biopharmaceuticals",
+   "sector": "healthcare",
+   "id": 765,
+   "slug": "biopharma",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "bulk_drugs",
+   "sector": "healthcare",
+   "id": 767,
+   "slug": "bulkdrugs",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "diagnostic_centres",
+   "sector": "healthcare",
+   "id": 1103,
+   "slug": "diagcenter",
+   "cat": "A",
+   "type": 82
+  },
+  {
+   "industry": "hospitals",
+   "sector": "healthcare",
+   "id": 503,
+   "slug": "hospitals",
+   "cat": "B",
+   "type": 1
+  },
+  {
+   "industry": "pharmaceuticals",
+   "sector": "healthcare",
+   "id": 30,
+   "slug": "pharma",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "cement",
+   "sector": "industrials",
+   "id": 10,
+   "slug": "cement",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "ceramic_tiles",
+   "sector": "industrials",
+   "id": 896,
+   "slug": "ceratiles",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "fertilisers",
+   "sector": "industrials",
+   "id": 19,
+   "slug": "fertilisers",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "packaging",
+   "sector": "industrials",
+   "id": 1112,
+   "slug": "packaging",
+   "cat": "C",
+   "type": 82
+  },
+  {
+   "industry": "paper",
+   "sector": "industrials",
+   "id": 26,
+   "slug": "paper",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "airport_infrastructure",
+   "sector": "infrastructure",
+   "id": 664,
+   "slug": "airportinfra",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "cold_chain",
+   "sector": "infrastructure",
+   "id": 680,
+   "slug": "coldchain",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "container_freight_stations_and_inland_container_depots",
+   "sector": "infrastructure",
+   "id": 682,
+   "slug": "cfsic",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "housing",
+   "sector": "infrastructure",
+   "id": 504,
+   "slug": "housing",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "ports",
+   "sector": "infrastructure",
+   "id": 665,
+   "slug": "ports",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "roads_and_highways",
+   "sector": "infrastructure",
+   "id": 33,
+   "slug": "roadshighway",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "telecom_towers_and_allied_services",
+   "sector": "infrastructure",
+   "id": 681,
+   "slug": "telecomtowers",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "warehousing",
+   "sector": "infrastructure",
+   "id": 691,
+   "slug": "warehousing",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "aluminium",
+   "sector": "metals",
+   "id": 1,
+   "slug": "aluminium",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "copper",
+   "sector": "metals",
+   "id": 42,
+   "slug": "copper",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "ferro_alloys",
+   "sector": "metals",
+   "id": 898,
+   "slug": "ferroalloys",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "steel_intermediates",
+   "sector": "metals",
+   "id": 37,
+   "slug": "steelintermediates",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "steel_pipes",
+   "sector": "metals",
+   "id": 773,
+   "slug": "steelpipes",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "steel_products",
+   "sector": "metals",
+   "id": 36,
+   "slug": "steelprod",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "educational_services",
+   "sector": "retail_and_other_services",
+   "id": 685,
+   "slug": "eduserv",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "gems_and_jewellery",
+   "sector": "retail_and_other_services",
+   "id": 899,
+   "slug": "gemsjewel",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "retailing",
+   "sector": "retail_and_other_services",
+   "id": 497,
+   "slug": "retailing",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "it_enabled_services",
+   "sector": "technology_media_and_telecomunication",
+   "id": 22,
+   "slug": "itenableservice",
+   "cat": "B",
+   "type": 1
+  },
+  {
+   "industry": "it_services",
+   "sector": "technology_media_and_telecomunication",
+   "id": 35,
+   "slug": "itservices",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "media_and_entertainment",
+   "sector": "technology_media_and_telecomunication",
+   "id": 555,
+   "slug": "mediaent",
+   "cat": "B",
+   "type": 1
+  },
+  {
+   "industry": "telecom_data_services",
+   "sector": "technology_media_and_telecomunication",
+   "id": 660,
+   "slug": "teledataserv",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "telecom_services",
+   "sector": "technology_media_and_telecomunication",
+   "id": 40,
+   "slug": "telecomserv",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "cotton_yarn",
+   "sector": "textiles",
+   "id": 17,
+   "slug": "cottonyarn",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "man_made_fibres",
+   "sector": "textiles",
+   "id": 23,
+   "slug": "manfibres",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "readymade_garments",
+   "sector": "textiles",
+   "id": 505,
+   "slug": "garments",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "domestic_freight_transportation_services",
+   "sector": "transportation",
+   "id": 566,
+   "slug": "dfts",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "shipping",
+   "sector": "transportation",
+   "id": 686,
+   "slug": "shipping",
+   "cat": "C",
+   "type": 1
+  },
+  {
+   "industry": "airline_services",
+   "sector": "travel",
+   "id": 564,
+   "slug": "airlineserv",
+   "cat": "A",
+   "type": 1
+  },
+  {
+   "industry": "hotels",
+   "sector": "travel",
+   "id": 20,
+   "slug": "hotesl",
+   "cat": "A",
+   "type": 1
+  }
+ ],
+ "excluded": [
+  "nbfc_report",
+  "nbfc_report_2023",
+  "nbfc_report_2024_25",
+  "nbfc_report_2025_26"
+ ]
+}

@@ -1,0 +1,452 @@
+[
+ {
+  "code": "15319",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2004",
+  "lookup_value": "Other grain milling and processing activities like manufacturing of poha/ muri etc,",
+  "pdf_value": "Other grain milling and processing activities like manufacturing of poha/ muri etc, n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "23109",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2004",
+  "lookup_value": "Manufacture of other coke oven products e.g. coal, coal tar and other products",
+  "pdf_value": "Manufacture of other coke oven products e.g. coal, coal tar and other products n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "24239",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2004",
+  "lookup_value": "Manufacture of other pharmaceutical and botanical products like hina powder etc.,",
+  "pdf_value": "Manufacture of other pharmaceutical and botanical products like hina powder etc., n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "28139",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2004",
+  "lookup_value": "Manufacture of other steam generators (except central eating hot water boilers)",
+  "pdf_value": "Manufacture of other steam generators (except central eating hot water boilers) n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "33119",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2004",
+  "lookup_value": "Manufacture of other medical and surgical equipment and orthopaedic appliances,",
+  "pdf_value": "Manufacture of other medical and surgical equipment and orthopaedic appliances, n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "2920",
+  "issue_type": "coverage_gap_missing_from_lookup",
+  "nic_version": "2008",
+  "lookup_value": null,
+  "pdf_value": "",
+  "severity": "medium",
+  "suggested_fix": "Add entry to lookup. Builder parser skipped it because the description is printed on the line BELOW the code (code-alone line)."
+ },
+ {
+  "code": "45402",
+  "issue_type": "coverage_gap_missing_from_lookup",
+  "nic_version": "2008",
+  "lookup_value": null,
+  "pdf_value": "Wholesale or retail sale of parts and accessories of motorcycles, mopeds, scooters and three wheelers",
+  "severity": "medium",
+  "suggested_fix": "Add entry to lookup. Builder parser skipped it because the description is printed on the line BELOW the code (code-alone line)."
+ },
+ {
+  "code": "88230",
+  "issue_type": "source_pdf_typo_excluded",
+  "nic_version": "2008",
+  "lookup_value": null,
+  "pdf_value": "Public order and safety activities",
+  "severity": "info",
+  "suggested_fix": "No action. Malformed code printed in PDF; correct code is 84230 (wrong division prefix). Lookup correctly omits it."
+ },
+ {
+  "code": "95494",
+  "issue_type": "source_pdf_typo_excluded",
+  "nic_version": "2008",
+  "lookup_value": null,
+  "pdf_value": "Motor driving school (non-professional)",
+  "severity": "info",
+  "suggested_fix": "No action. Malformed code printed in PDF; correct code is 85494 (wrong division prefix). Lookup correctly omits it."
+ },
+ {
+  "code": "10109",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2008",
+  "lookup_value": "Production, processing and preserving of other meat and meat products",
+  "pdf_value": "Production, processing and preserving of other meat and meat products n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "15129",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2008",
+  "lookup_value": "Manufacture of other consumer goods of leather and substitutes of leather",
+  "pdf_value": "Manufacture of other consumer goods of leather and substitutes of leather n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "28249",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2008",
+  "lookup_value": "Manufacture of other machinery for mining, quarrying and construction",
+  "pdf_value": "Manufacture of other machinery for mining, quarrying and construction n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "28269",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2008",
+  "lookup_value": "Manufacture of other machinery for textiles, apparel and leather production",
+  "pdf_value": "Manufacture of other machinery for textiles, apparel and leather production n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "43302",
+  "issue_type": "desc_diff_substantive_review",
+  "nic_version": "2008",
+  "lookup_value": "Interior completion such as ceilings, wooden wall coverings, movable partitions etc. ; Laying of parquet and other wood floor coverings, carpets and linoleum, w",
+  "pdf_value": "Interior completion such as ceilings, wooden wall coverings, movable and linoleum, wallpaper; tiling with ceramic, concrete or cut stone ceramic etc.",
+  "severity": "low",
+  "suggested_fix": "Review. Independent parse diverges, but lookup text is the coherent/correct reading; divergence is a multi-line-wrap artifact in the audit parser."
+ },
+ {
+  "code": "773",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2008",
+  "lookup_value": "Renting and leasing of other machinery, equipment and tangible goods",
+  "pdf_value": "Renting and leasing of other machinery, equipment and tangible goods n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "7730",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2008",
+  "lookup_value": "Renting and leasing of other machinery, equipment and tangible goods",
+  "pdf_value": "Renting and leasing of other machinery, equipment and tangible goods n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "104099",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Manufacture of other vegetable oil, animal oil and fats",
+  "pdf_value": "Manufacture of other vegetable oil, animal oil and fats n.e.c",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "143099",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Manufacture of other knitted and crocheted apparel",
+  "pdf_value": "Manufacture of other knitted and crocheted apparel n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "170199",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Manufacture of other primary paper and paperboard",
+  "pdf_value": "Manufacture of other primary paper and paperboard n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "170999",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Manufacture of other articles of paper and paperboard",
+  "pdf_value": "Manufacture of other articles of paper and paperboard n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "2399",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Manufacture of other non-metallic mineral products",
+  "pdf_value": "Manufacture of other non-metallic mineral products n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "239999",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Manufacture of other non-metallic mineral products",
+  "pdf_value": "Manufacture of other non-metallic mineral products n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "251199",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Manufacture of tanks, reservoirs and containers of metal",
+  "pdf_value": "Manufacture of tanks, reservoirs and containers of metal n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "265299",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Manufacture of other components for clocks and watches",
+  "pdf_value": "Manufacture of other components for clocks and watches n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "281699",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Manufacture of other lifting and handling equipment",
+  "pdf_value": "Manufacture of other lifting and handling equipment n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "302099",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Manufacture of railway locomotives and rolling stock",
+  "pdf_value": "Manufacture of railway locomotives and rolling stock n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "303099",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Manufacture of air and spacecraft and related machinery",
+  "pdf_value": "Manufacture of air and spacecraft and related machinery n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "325099",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Manufacture of other medical and dental instruments",
+  "pdf_value": "Manufacture of other medical and dental instruments n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "382199",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Treatment and disposal of other non-hazardous waste",
+  "pdf_value": "Treatment and disposal of other non-hazardous waste n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "429099",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Other construction of other civil engineering projects",
+  "pdf_value": "Other construction of other civil engineering projects n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "432199",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Other electrical installation, repair and maintenance",
+  "pdf_value": "Other electrical installation, repair and maintenance n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "465399",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Wholesale of other agricultural equipment and supplies,",
+  "pdf_value": "Wholesale of other agricultural equipment and supplies, n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "475999",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Retail sale of other household articles and equipment",
+  "pdf_value": "Retail sale of other household articles and equipment n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "477199",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Retail sale of other clothing, footwear and leather articles",
+  "pdf_value": "Retail sale of other clothing, footwear and leather articles n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "522199",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Other service activities incidental to land transportation",
+  "pdf_value": "Other service activities incidental to land transportation n.e.c. 150",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "522399",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Other service activities incidental to air transportation",
+  "pdf_value": "Other service activities incidental to air transportation n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "551002",
+  "issue_type": "desc_diff_substantive_review",
+  "nic_version": "2025",
+  "lookup_value": "Provision of short-term lodging facilities to members of a particular organisation such as govt. guest houses, company guest houses, circuit houses and similar ",
+  "pdf_value": "Provision of short-term lodging facilities to members of a company guest houses, circuit houses and similar establishments with reactive customer services",
+  "severity": "low",
+  "suggested_fix": "Review. Independent parse diverges, but lookup text is the coherent/correct reading; divergence is a multi-line-wrap artifact in the audit parser."
+ },
+ {
+  "code": "592099",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Other sound recording and music publishing activities",
+  "pdf_value": "Other sound recording and music publishing activities n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "612099",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Telecommunication reselling activities and intermediation service activities for telecommunication",
+  "pdf_value": "Telecommunication reselling activities and intermediation service activities for telecommunication n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "749",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Other professional, scientific and technical activities",
+  "pdf_value": "Other professional, scientific and technical activities n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "749199",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Other patent brokering and marketing service activities",
+  "pdf_value": "Other patent brokering and marketing service activities n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "749999",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Other professional, scientific and technical activities",
+  "pdf_value": "Other professional, scientific and technical activities n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "889099",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Other social work activities without accommodation",
+  "pdf_value": "Other social work activities without accommodation n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "931199",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Other activities related to operation of sports facilities",
+  "pdf_value": "Other activities related to operation of sports facilities n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": "941299",
+  "issue_type": "desc_diff_substantive_review",
+  "nic_version": "2025",
+  "lookup_value": "Activities of other organisations that chiefly focus on a particular scholarly discipline or professional or technical field, n.e.c.",
+  "pdf_value": "Activities of other organisations that chiefly focus on a technical field, n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Review. Independent parse diverges, but lookup text is the coherent/correct reading; divergence is a multi-line-wrap artifact in the audit parser."
+ },
+ {
+  "code": "961099",
+  "issue_type": "desc_minor_dropped_nec",
+  "nic_version": "2025",
+  "lookup_value": "Washing and cleaning of other textile and fur products,",
+  "pdf_value": "Washing and cleaning of other textile and fur products, n.e.c.",
+  "severity": "low",
+  "suggested_fix": "Optional. Lookup omits trailing \"n.e.c.\" present in PDF (lost on line-wrap). Cosmetic; meaning largely preserved."
+ },
+ {
+  "code": null,
+  "issue_type": "no_industry_bucket_field",
+  "nic_version": "all",
+  "lookup_value": "fields: code, nic_version, level, description, section, section_title, division, group, class",
+  "pdf_value": null,
+  "severity": "info",
+  "suggested_fix": "Lookup has NO dedicated industry-bucket field. The only grouping is the NIC section (section/section_title). CRISIL-industry mapping must be added as a separate file."
+ },
+ {
+  "code": null,
+  "issue_type": "section_title_source_typos",
+  "nic_version": "2004/2008",
+  "lookup_value": "e.g. \"AGRICULTURE, FORESTY AND FISHING\", \"TRANAPORT AND STORAGE\", \"ACCOMODATION...\", \"TRANSPORT , STORAG AND COMMUNICATIONS\", \"AIRCONDITION\"",
+  "pdf_value": "same strings appear verbatim in the source PDFs",
+  "severity": "info",
+  "suggested_fix": "Cosmetic. Typos are faithful to source PDFs; fix only display strings if needed."
+ },
+ {
+  "code": null,
+  "issue_type": "section_title_casing_inconsistent",
+  "nic_version": "all",
+  "lookup_value": "2004 & 2008 section_title = ALL CAPS; 2025 = Title Case",
+  "pdf_value": "reflects source PDF casing",
+  "severity": "info",
+  "suggested_fix": "Normalize casing if section_title is shown in UI."
+ },
+ {
+  "code": null,
+  "issue_type": "readme_count_discrepancy",
+  "nic_version": "2025",
+  "lookup_value": "file: 257 groups / 2693 total",
+  "pdf_value": "NIC_LOOKUP.md prose claims 258 groups / 2,694 total",
+  "severity": "info",
+  "suggested_fix": "Doc nit. Independent parse confirms 257/2693; update the .md prose."
+ }
+]

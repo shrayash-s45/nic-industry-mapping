@@ -1,0 +1,434 @@
+
+## DIV 01 [A] AGRICULTURE , HUNTING AND RELATED SERVICE ACTIVITIES
+  0111  Growing of cereals and other crops n.e.c.
+  0112  Growing of vegetables, horticultural specialties and nursery products
+  0113  Growing of fruit, nuts, beverage and spice crops
+  0121  Farming of cattle , sheep, goats, horses, asses, mules and hinnies; dairy farming [includes stu
+  0122  Other animal farming; production of animal products n.e.c.
+  0130  Growing of crops combined with farming of animals (mixed farming). [This class includes crop gr
+  0140  Agricultural and animal husbandry service activities, except veterinary activities.[This class 
+  0150  Hunting, trapping and game propagation including related service activities
+
+## DIV 02 [A] FORESTRY, LOGGING AND RELATED SERVICE ACTIVITIES
+  0200  Forestry, logging and related service activities
+
+## DIV 05 [B] FISHING, OPERATION OF FISH HATCHERIES AND FISH FARMS; SERVICE ACTIVITI
+  0501  Fishing
+  0502  Fish Farming
+
+## DIV 10 [C] MINING OF COAL AND LIGNITE; EXTRACTION OF PEAT
+  1010  Mining and agglomeration of hard coal [Includes under ground or open-cut mining of anthracite, 
+  1020  Mining and agglomeration of lignite [Includes under ground or open-cut mining of lignite (brown
+  1030  Extraction and agglomeration of peat [incl. digging of peat]
+
+## DIV 11 [C] EXTRACTION OF CRUDE PETROLEUM AND NATURAL GAS; SERVICE ACTIVITIES INCI
+  1110  Extraction of crude petroleum and natural gas [including liquefaction/ regasification of natura
+  1120  Service activities incidental to oil and gas extraction excluding surveying [ This class includ
+
+## DIV 12 [C] MINING OF URANIUM AND THORIUM ORES
+  1200  Mining of uranium and thorium ores (e.g. pitchblende), including concentrating of such ores
+
+## DIV 13 [C] MINING OF METAL ORES [ This Division includes the extraction of metal 
+  1310  Mining of iron ores [includes mining of hematite, magnetite, limonite, siderite or taconite etc
+  1320  Mining of non-ferrous metal ores, except uranium and thorium ores
+
+## DIV 14 [C] OTHER MINING AND QUARRYING
+  1410  Quarrying of stone, sand and clay
+  1421  Mining of chemical and fertilizer minerals
+  1422  Extraction of salt. [Includes salt mining, crushing and screening and salt production by solar 
+  1429  Other mining and quarrying n.e.c.
+
+## DIV 15 [D] MANUFACTURE OF FOOD PRODUCTS AND BEVERAGES
+  1511  Production, processing and preserving of meat and meat products.
+  1512  Processing and preserving of fish and fish products [fishing and processing of the catch aboard
+  1513  Processing and preserving of fruit, vegetables and edible nuts
+  1514  Manufacture of vegetable and animal oils and fats [Wet corn milling and production of corn oil 
+  1520  Manufacture of dairy product [production of raw milk is classified in class 0121]
+  1531  Manufacture of grain mill products [Manufacture of potato flour and meal is classified in class
+  1532  Manufacture of starches and starch products
+  1533  Manufacture of prepared animal feeds
+  1541  Manufacture of bakery products
+  1542  Manufacture of sugar [manufacture of glucose and other sugars made from starches is classified 
+  1543  Manufacture of cocoa, chocolate and sugar confectionery
+  1544  Manufacture of macaroni, noodles, couscous and similar farinaceous products
+  1549  Manufacture of other food products n.e.c.
+  1551  Distilling, rectifying and blending of spirits; ethyl alcohol production from fermented materia
+  1552  Manufacture of wines
+  1553  Manufacture of malt liquors and malt
+  1554  Manufacture of soft drinks; production of mineral waters
+
+## DIV 16 [D] MANUFACTURE OF TOBACCO PRODUCTS
+  1600  Manufacture of tobacco products [ tobacco related products are also included while preliminary 
+
+## DIV 17 [D] MANUFACTURE OF TEXTILES
+  1711  Preparation and spinning of textile fiber including weaving of textiles (excluding khadi/handlo
+  1712  Finishing of textile excluding khadi/handloom (This class includes finishing of textiles of Cla
+  1713  Preparation and spinning of textile fiber including weaving of textiles (khadi/handloom)
+  1714  Finishing of textiles (khadi/handloom)
+  1721  Manufacture of made-up textile articles, except apparel
+  1722  Manufacture of carpet and rugs other than by hand [manufacture of linoleum and other hard surfa
+  1723  Manufacture of cordage, rope, twine and netting
+  1724  Embroidery work, zari work and making of ornamental trimmings by hand
+  1725  Manufacture of blankets, shawls, carpets, rugs and other similar textile products by hand
+  1729  Manufacture of other textiles n.e.c.
+  1730  Manufacture of knitted and crocheted fabrics and articles
+
+## DIV 18 [D] MANUFACTURE OF WEARING APPAREL; DRESSING AND DYEING OF FUR
+  1810  Manufacture of wearing apparel, except fur apparel [this class includes manufacture of wearing 
+  1820  Dressing and dyeing of fur; manufacture of articles of fur
+
+## DIV 19 [D] TANNING AND DRESSING OF LEATHER; MANUFACTURE OF LUGGAGE, HANDBAGS SADD
+  1911  Tanning and dressing of leather
+  1912  Manufacture of luggage, handbags, and the like, saddlery and harness
+  1920  Manufacture of footwear.
+
+## DIV 20 [D] MANUFACTURE OF WOOD AND OF PRODUCTS OF WOOD AND CORK,EXCEPT FURNITURE;
+  2010  Saw milling and planing of wood
+  2021  Manufacture of veneer sheets; manufacture of plywood, laminboard, particle board and other pane
+  2022  Manufacture of builders’ carpentry and joinery
+  2023  Manufacturing of wooden containers
+  2029  Manufacture of other products of wood, manufacture of articles of cork, straw and plaiting mate
+
+## DIV 21 [D] MANUFACTURE OF PAPER AND PAPER PRODUCTS
+  2101  Manufacture of pulp, paper and paper board
+  2102  Manufacture of corrugated paper and paperboard and of containers of paper and paperboard
+  2109  Manufacture of other articles of paper and paperboard
+
+## DIV 22 [D] PUBLISHING, PRINTING AND REPRODUCTION OF RECORDED MEDIA
+  2211  Publishing of books, brochures, musical books and other publications.
+  2212  Publishing of newspapers, journals and periodicals [includes periodicals of technical or genera
+  2213  Publishing of recorded media [includes publishing of records and other recorded audio media, pu
+  2219  Other publishing [includes publishing of photos and postcards, greeting cards, time-tables, for
+  2221  Printing [Includes printing of newspapers, magazines, periodicals, journals and other material 
+  2222  Service activities related to printing
+  2230  Reproduction of recorded media [This class includes reproduction of records, audio, video and c
+
+## DIV 23 [D] MANUFACTURE OF COKE, REFINED PETROLEUM PRODUCTS AND NUCLEAR FUEL
+  2310  Manufacture of coke oven products [This class includes the operation of coke ovens chiefly for 
+  2320  Manufacture of refined petroleum products
+  2330  Processing of nuclear fuel [includes extraction of uranium metal from pitchblende or other uran
+
+## DIV 24 [D] MANUFACTURE OF CHEMICALS AND CHEMICAL PRODUCTS
+  2411  Manufacture of basic chemicals except fertilizers and nitrogen compounds
+  2412  Manufacture of fertilizers and nitrogen compounds
+  2413  Manufacture of plastics in primary forms and of synthetic rubber.
+  2421  Manufacture of pesticides and other agro chemical products
+  2422  Manufacture of paints, varnishes and similar coatings, printing ink and mastics
+  2423  Manufacture of pharmaceuticals, medicinal chemicals and botanical products
+  2424  Manufacture of soap and detergents, cleaning and polishing preparations, perfumes and toilet pr
+  2429  Manufacture of other chemical product n.e.c.
+  2430  Manufacture of man-made fibers [This class includes manufacture of artificial or synthetic fila
+
+## DIV 25 [D] MANUFACTURE OF RUBBER AND PLASTIC PRODUCTS
+  2511  Manufacture of rubber tyres and tubes; retreading and rebuilding of rubber tyres
+  2519  Manufacture of other rubber products
+  2520  Manufacture of plastic products
+
+## DIV 26 [D] MANUFACTURE OF OTHER NON-METALLIC MINERAL PRODUCTS
+  2610  Manufacture of glass and glass products
+  2691  Manufacture of non-structural non-refractory ceramic ware
+  2692  Manufacture of refractory ceramic products
+  2693  Manufacture of structural non-refractory clay and ceramic products
+  2694  Manufacture of cement, lime and plaster
+  2695  Manufacture of articles of concrete, cement and plaster
+  2696  Cutting, shaping and finishing of stone[ includes cutting, shaping and finishing stone for use 
+  2699  Manufacture of other non-metallic mineral products n.e.c.
+
+## DIV 27 [D] MANUFACTURE OF BASIC METALS
+  2711  Manufacture of ferro alloys.
+  2712  Manufacture of Direct Reduced Iron (DRI)/ Sponge Iron and other spongy ferrous products.
+  2713  Manufacture of Pig Iron (hot metal).
+  2714  Manufacture of semi -finished products (ingots/ billets/ blooms/ slabs)
+  2715  Manufacture of non-flat steel products (bars, rods, structurals, rails )
+  2716  Manufacture of flat steel products not coated
+  2717  Manufacture of flat products, coated with zinc, tin, chromium or other materials
+  2718  Manufacture of steel wires made in wire drawing mills
+  2719  Manufacture of other basic iron and steel n.e.c.
+  2720  Manufacture of basic precious and non-ferrous metals
+  2731  Casting of iron and steel
+  2732  Casting of non-ferrous metals
+
+## DIV 28 [D] MANUFACTURE OF FABRICATED METAL PRODUCTS, EXCEPT MACHINERY AND EQUIPME
+  2811  Manufacture of structural metal products
+  2812  Manufacture of tanks, reservoirs and containers of metal [ includes manufacture of containers o
+  2813  Manufacture of steam generators, except central heating hot water boilers
+  2891  Forging, pressing , stamping and roll-forming of metal; powder metallurgy
+  2892  Treatment and coating of metals; general mechanical engineering on a fee or contract basis
+  2893  Manufacture of cutlery, hand tools and general hardware
+  2899  Manufacture of other fabricated metal products n.e.c.
+
+## DIV 29 [D] MANUFACTURE OF MACHINERY AND EQUIPMENT N.E.C.
+  2911  Manufacture of engines and turbines, except aircraft, vehicle and cycle engines
+  2912  Manufacture of pumps, compressors, taps and valves [hydraulic power engines and motors; pumps f
+  2913  Manufacture of bearings, gears, gearing and driving elements [ball and roller bearings includin
+  2914  Manufacture of ovens, furnaces and furnace burners
+  2915  Manufacture of lifting and handling equipment [machines for mechanical handling of materials, g
+  2919  Manufacture of other general purpose machinery
+  2921  Manufacture of agricultural and forestry machinery
+  2922  Manufacture of machine-tools
+  2923  Manufacture of machinery for metallurgy: converters, ingot moulds, ladles and casting machines;
+  2924  Manufacture of machinery for mining, quarrying and construction
+  2925  Manufacture of machinery for food, beverage and tobacco processing
+  2926  Manufacture of machinery for textile, apparel and leather production [This class includes manuf
+  2927  Manufacture of weapons and ammunition [includes tanks and other fighting vehicles; heavy weapon
+  2929  Manufacture of other special purpose machinery
+  2930  Manufacture of domestic appliances, n.e.c.
+
+## DIV 30 [D] MANUFACTURE OF OFFICE, ACCOUNTING AND COMPUTING MACHINERY
+  3000  Manufacture of office, accounting and computing machinery
+
+## DIV 31 [D] MANUFACTURE OF ELECTRICAL MACHINERY AND APPARATUS N.E.C.
+  3110  Manufacture of electric motors, generators and transformers
+  3120  Manufacture of electricity distribution and control apparatus [electrical apparatus for switchi
+  3130  Manufacture of insulated wire and cable [insulated (including enamelled or anodized) wire, cabl
+  3140  Manufacture of accumulators, primary cells and primary batteries
+  3150  Manufacture of electric lamps and lighting equipment
+  3190  Manufacture of other electrical equip ment n.e.c.
+
+## DIV 32 [D] MANUFACTURE OF RADIO, TELEVISION AND COMMUNICATION EQUIPMENT AND APPAR
+  3210  Manufacture of electronic valves and tubes and other electronic components
+  3220  Manufacture of television and radio transmitters and apparatus for line telephony and line tele
+  3230  Manufacture of television and radio receivers, sound or video recording or reproducing apparatu
+
+## DIV 33 [D] MANUFACTURE OF MEDICAL, PRECISION AND OPTICAL INSTRUMENTS, WATCHES AND
+  3311  Manufacture of medical and surgical equipment and orthopedic appliances
+  3312  Manufacture of instruments and appliances for measuring, checking, testing, navigating and othe
+  3313  Manufacture of industrial process control equipment [apparatus used for automatic continuous me
+  3320  Manufacture of optical instruments and photographic equipment
+  3330  Manufacture of watches and clocks
+
+## DIV 34 [D] MANUFACTURE OF MOTOR VEHICLES, TRAILERS AND SEMI-TRAILERS
+  3410  Manufacture of motor vehicles
+  3420  Manufacture of bodies (coach work) for motor vehicles; manufacture of trailers and semi-trailer
+  3430  Manufacture of parts and accessories for motor vehicles and their engines [brakes, gear boxes, 
+
+## DIV 35 [D] MANUFACTURE OF OTHER TRANSPORT EQUIPMENT
+  3511  Building and repairing of ships [This class includes ship building and repairing (other than ya
+  3512  Building and repairing of pleasure and sporting boats
+  3520  Manufacture of railway and tramway locomotives and rolling stock
+  3530  Manufacture of aircraft and spacecraft
+  3591  Manufacture of motorcycles [Repair and maintenance is covered under sub-class 50404]
+  3592  Manufacture of bicycles and invalid carriages
+  3599  Manufacture of other transport equipment n.e.c.
+
+## DIV 36 [D] MANUFACTURE OF FURNITURE; MANUFACTURING N.E.C.
+  3610  Manufacture of furniture
+  3691  Manufacture of jewellery and related articles
+  3692  Manufacture of musical instruments [this class includes manufacture of keyboard stringed instru
+  3693  Manufacture of sports goods
+  3694  Manufacture of games and toys
+  3699  Other manufacturing n.e.c.
+
+## DIV 37 [D] RECYCLING
+  3710  Recycling of metal waste and scrap [from rejected aluminum, utensil, containers and other used 
+  3720  Recycling of non-metal waste and scrap [from old new papers, rejected glass articles and used n
+
+## DIV 40 [E] ELECTRICITY, GAS, STEAM AND HOT WATER SUPPLY
+  4010  Production , collection and distribution of electricity
+  4020  Manufacture of gas; distribution of gaseous fuels through mains
+  4030  Steam and hot water supply
+
+## DIV 41 [E] COLLECTION, PURIFICATION AND DISTRIBUTION OF WATER
+  4100  Collection, Purification and distribution of water
+
+## DIV 45 [F] CONSTRUCTION
+  4510  Site preparation
+  4520  Building of complete constructions or parts thereof; civil engineering
+  4530  Building installation [ These activities are usually performed at the site of construction, alt
+  4540  Building completion [ Includes activities that contribute to the completion or finishing of a c
+  4550  Renting of construction or demolition equipment with operator [Renting of machinery and equipme
+
+## DIV 50 [G] SALE , MAINTENANCE AND REPAIR OF MOTOR VEHICLES AND MOTORCYCLES; RETAI
+  5010  Sale of motor vehicles [Includes wholesale and retail sale of new and used passenger motor vehi
+  5020  Maintenance and repair of motor vehicles [including washing and polishing etc.]
+  5030  Sale of motor vehicle parts and accessories [Includes wholesale and retail sale of all kinds of
+  5040  Sale, maintenance and repair of motorcycles and related parts and accessories
+  5050  Retail sale of automotive fuel [ includes the activity of petrol filling stations. This activit
+
+## DIV 51 [G] WHOLESALE TRADE AND COMMISSION TRADE, EXCEPT OF MOTOR VEHICLES AND MOT
+  5110  Wholesale on a fee or contract basis. [Includes commission agents, commodity brokers and auctio
+  5121  Wholesale of agricultural raw materials and live animals
+  5122  Wholesale of food, beverages and tobacco [includes wholesale of fruits and vegetables, dairy pr
+  5131  Wholesale of textiles, clothing and footwear
+  5139  Wholesale of other household goods
+  5141  Wholesale of solid, liquid and gaseous fuels and related products.
+  5142  Wholesale of metals and metal ores
+  5143  Wholesale of construction materials, hardware, plumbing and heating equipment and supplies
+  5149  Wholesale of other intermediate products, waste and scrap [includes basic industrial chemicals,
+  5151  Wholesale of computers, computer peripheral equipment and software
+  5152  Wholesale of electronic parts and equipments
+  5159  Wholesale of other machinery, equipment and supplies
+  5190  Other wholesale [Includes specialized wholesale not covered in any one of the previous categori
+
+## DIV 52 [G] RETAIL TRADE, EXCEPT OF MOTOR VEHICLES AND MOTORCYCLES; REPAIR OF PERS
+  5211  Retail sale in non-specialized stores with food, beverages or tobacco predominating [Includes m
+  5219  Other retail sale in non-specialized stores [Includes mainly the so-called departmental stores 
+  5220  Retail sale of food, beverages and tobacco in specialized stores
+  5231  Retail sale of pharmaceutical and medical goods, cosmetic and toilet articles
+  5232  Retail sale of textiles, clothing, footwear and leather goods [including travel accessories]
+  5233  Retail sale of household appliances, articles and equipment
+  5234  Retail sale of hardware, paints and glass
+  5239  Other retail sale in specialized stores
+  5240  Retail sale of second-hand goods in stores
+  5251  Retail sale via mail order houses [includes the activity of retail selling through tele-shoppin
+  5252  Retail sale via stalls and markets
+  5259  Other non-store retail sale [ including network marketing ]
+  5260  Repair of personal and household goods [Includes repair of personal and household goods when no
+
+## DIV 55 [H] HOTELS AND RESTAURANTS
+  5510  Hotels; camping sites and other provision of short-stay accommodation [ Restaurant facilities o
+  5520  Restaurants, bars and canteens [ Sales through vending machines is classified in
+
+## DIV 60 [I] LAND TRANSPORT; TRANSPORT VIA PIPELINES
+  6010  Transport via railways [Includes passenger and freight transport by inter-urban railways. Also 
+  6021  Other scheduled passenger land transport [Includes activities providing regular urban, suburban
+  6022  Other non-scheduled passenger land transport [Includes passenger land transport such as taxi op
+  6023  Freight transport by road
+  6030  Transport via pipelines [Includes transport of gases, liquids, slurry and other commodities via
+
+## DIV 61 [I] WATER TRANSPORT
+  6110  Sea and coastal water transport
+  6120  Inland water transport
+
+## DIV 62 [I] AIR TRANSPORT
+  6210  Scheduled air transport
+  6220  Non-scheduled air transport
+
+## DIV 63 [I] SUPPORTING AND AUXILLIARY TRANSPORT ACTIVITIES; ACTIVITIES OF TRAVEL A
+  6301  Cargo handling
+  6302  Storage and warehousing
+  6303  Other supporting transport activities
+  6304  Activities of travel agencies and tour operators; tourist assistance activities n.e.c. [Include
+  6309  Activities of other transport agencies [Includes forwarding of freight, organisation or arrange
+
+## DIV 64 [I] POST AND TELECOMMUNICATIONS
+  6411  National post activities [ Postal savings activities and other financial activities carried out
+  6412  Courier activities other than national post activities
+  6420  Telecommunications [Production of radio and television programmes, whether or not combined with
+
+## DIV 65 [J] FINANCIAL INTERMEDIATION, EXCEPT INSURANCE AND PENSION FUNDING
+  6511  Central banking [relates to the functions and working of the Reserve Bank of India].
+  6519  Other monetary intermediation. [includes monetary intermediation of commercial banks, discount 
+  6591  Financial leasing [Operational leasing is classified in division 71]
+  6592  Other credit granting.[This class includes financial intermediation primarily concerned with ma
+  6599  Other financial intermediation n.e.c. [This class includes other financial intermediation prima
+
+## DIV 66 [J] INSURANCE AND PENSION FUNDING, EXCEPT COMPULSORY SOCIAL SECURITY
+  6601  Life insurance [This class includes life insurance (including reinsurance) and other long-term 
+  6602  Pension funding [This class includes the provision of retirement incomes, including activities 
+  6603  Non-life insurance
+
+## DIV 67 [J] ACTIVITIES AUXILIARY TO FINANCIAL INTERMEDIATION
+  6711  Administration of financial markets. [This class includes the operation and supervision of fina
+  6712  Security dealing activities. [This class includes dealing in financial market on behalf of othe
+  6719  Activities auxiliary to financial intermediation n.e.c. [This class includes activities of fina
+  6720  Activities auxiliary to insurance and pension funding [This class includes activities involved 
+
+## DIV 70 [K] REAL ESTATE ACTIVITIES
+  7010  Real estate activities with own or leased property. [This class includes buying, selling, renti
+  7020  Real estate activities on a fee or contract basis. [This class includes buying, selling, rentin
+
+## DIV 71 [K] RENTING OF MACHINERY AND EQUIPMENT WITHOUT OPERATOR AND OF PERSONAL AN
+  7111  Renting of land transport equipment [Renting without operator of all kinds of land transport eq
+  7112  Renting of water transport equipment [Renting of water transport equipment with operator is cla
+  7113  Renting of air transport equipment [Renting of air transport equipment with operator is classif
+  7121  Renting of agricultural machinery and equipment [Renting of this machinery or equipment with op
+  7122  Renting of construction and civil engineering machinery and equipment. [Renting of this machine
+  7123  Renting of office machinery and equipment [including computers]
+  7129  Renting of other machinery and equipment n.e.c.
+  7130  Renting of personal and household goods n.e.c. [ includes renting of all kinds of personal and 
+
+## DIV 72 [K] COMPUTER AND RELATED ACTIVITIES
+  7210  Hardware consultancy.[This class includes consultancy on type and configuration of hardware wit
+  7221  Software publishing
+  7229  Other software consultancy and supply
+  7230  Data processing. [This includes the processing or tabulation of all types of data. Provision of
+  7240  Database activities and distribution of electronic content [This includes data base development
+  7250  Maintenance and repair of office, accounting and computing machinery
+  7290  Other computer related activities [for example maintenance of websites of other firms/ creation
+
+## DIV 73 [K] RESEARCH AND DEVELOPMENT
+  7310  Research and experimental development on natural sciences and engineering (NSE). [This class in
+  7320  Research and experimental development on social sciences and humanities (SSH). [This class incl
+
+## DIV 74 [K] OTHER BUSINESS ACTIVITIES
+  7411  Legal activities.[Legal services such as those rendered by advocates, barristers, solicitors, p
+  7412  Accounting, book-keeping and auditing activities; tax consultancy. [Data processing and tabulat
+  7413  Market research and public opinion polling.[This class includes investigation on market potenti
+  7414  Business and management consultancy activities.[This class includes the provision of advice, gu
+  7421  Architectural and engineering activities and related technical consultancy[Test drilling in con
+  7422  Technical testing and analysis.[Testing and analysis of medical and dental specimen are classif
+  7430  Advertising.[Printing of advertising material is classified in class 2221, Market research in c
+  7491  Labour recruitment and provision of personnel. [Activities of farm labour contractors are class
+  7492  Investigation and security activities
+  7493  Building-cleaning and industrial cleaning activities
+  7494  Photographic activities. [Includes microfilming, processing motion picture film related to the 
+  7495  Packaging activities. [Packing activities incidental to transport are classified in class 6309]
+  7499  Other business activities n.e.c.[This class includes service activities generally delivered to 
+
+## DIV 75 [L] PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY
+  7511  General (overall) public service activities.[Includes activities related to executive and legis
+  7512  Regulation of the activities of agencies that provide healthcare, education, cultural services 
+  7513  Regulation of and contribution to more efficient operation of business [ Includes such governme
+  7514  Ancillary service activities for the Government as a whole .[Includes administration     and op
+  7521  Foreign affairs [including administration, operation and support for information and cultural s
+  7522  Defence activities [Educational activities of military schools etc. are classified in the relev
+  7523  Public order and safety activities [Includes police and fire protection; administration and ope
+  7530  Compulsory social security activities. [Includes funding and administration of government provi
+
+## DIV 80 [M] EDUCATION
+  8010  Primary education
+  8021  General Secondary/Senior Secondary education [ including special school-type education for hand
+  8022  Technical and vocational Secondary/Senior Secondary education[includes all type of technical an
+  8030  Higher education [Includes post-secondary/senior secondary sub-degree level education that lead
+  8090  Other education
+
+## DIV 85 [N] HEALTH AND SOCIAL WORK
+  8511  Hospital activities.[Includes the activities of general and specialized hospitals, sanatoria, a
+  8512  Medical and dental practice activities. [Includes consultation and treatment activities of gene
+  8519  Other human health activities [Includes all activities for human health other than by hospitals
+  8520  Veterinary activities [including clinico-pathological and other diagnostic activities pertainin
+  8531  Social work activities with accommodation. [Includes the activities of orphanages, children boa
+  8532  Social work activities without accommodation. [Includes a variety of social, counselling, welfa
+
+## DIV 90 [O] SEWAGE AND REFUSE DISPOSAL, SANITATION AND SIMILAR ACTIVITIES
+  9000  Sewage and refuse disposal, sanitation and similar activities
+
+## DIV 91 [O] ACTIVITIES OF MEMBERSHIP ORGANISATIONS N.E.C.
+  9111  Activities of business and employers organisations [Includes activities of industry association
+  9112  Activities of professional organisations [This class includes the activities of associations of
+  9120  Activities of trade unions [Includes activities of associations whose members are mainly employ
+  9191  Activities of religious organisations [Includes the activities of religious organisations or in
+  9192  Activities of political organisations
+  9199  Activities of other membership organizations n.e.c. [Includes rotary clubs, student association
+
+## DIV 92 [O] RECREATIONAL, CULTURAL AND SPORTING ACTIVITIES
+  9211  Motion picture and video production and distribution [including documentaries and animated film
+  9212  Motion picture projection
+  9213  Radio and television activities [Includes production of radio and television programmes, whethe
+  9214  Dramatic arts, music and other arts activities [Includes the production, for the general public
+  9219  Other entertainment activities n.e.c. [Includes activities of ball rooms, video parlours, disco
+  9220  News agency activities
+  9231  Library and archives activities
+  9232  Museums’ activities and preservation of historical sites and buildings
+  9233  Botanical and zoological gardens and nature reserves activities.
+  9241  Sporting activities
+  9249  Other recreational activities [Includes fairs and shows of a recreational nature; management an
+
+## DIV 93 [O] OTHER SERVICE ACTIVITIES
+  9301  Washing and (dry-) cleaning of textile and fur products [including laundry collection and deliv
+  9302  Hair dressing and other beauty treatment [including facial massage, manicure and pedicure and m
+  9303  Funeral and related activities [such as operation and maintenance of cremation/burial grounds a
+  9309  Other service activities n.e.c. [Includes sauna and steam baths, reducing and slandering salons
+
+## DIV 95 [P] ACTIVITIES OF PRIVATE HOUSEHOLDS AS EMPLOYERS OF DOMESTIC STAFF
+  9500  Activities of private households as employers of domestic staff. [Includes the activities of pr
+
+## DIV 96 [P] UNDIFFERENCIATED GOODS-PRODUCING ACTIVITIES OF PRIVATE HOUSEHOLDS FOR 
+  9600  Undifferenciated goods-producing activities of private households for own use. [Includes the un
+
+## DIV 97 [P] UNDIFFERENCIATED SERVICE-PRODUCING ACTIVITIES OF PRIVATE HOUSEHOLDS FO
+  9700  Undifferenciated service-producing activities of private households for own use. [Includes the 
+
+## DIV 99 [Q] EXTRA TERRITORIAL ORGANIZATIONS AND BODIES
+  9900  Extra territorial organizations and bodies [Includes the activities of international organisati

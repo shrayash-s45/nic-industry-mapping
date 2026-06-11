@@ -1,0 +1,637 @@
+
+## DIV 01 [A] Crop and animal production, hunting and related service activities
+  0111  Growing of cereals (except rice), leguminous crops and oil seeds
+  0112  Growing of rice
+  0113  Growing of vegetables and melons, roots and tubers
+  0114  Growing of sugar cane
+  0115  Growing of tobacco
+  0116  Growing of fibre crops
+  0119  Growing of other non-perennial crops
+  0121  Growing of grapes
+  0122  Growing of tropical and sub-tropical fruits
+  0123  Growing of citrus fruits
+  0124  Growing of pome fruits and stone fruits
+  0125  Growing of other tree and bush fruits and nuts
+  0126  Growing of oleaginous fruits
+  0127  Growing of beverage crops
+  0128  Growing of spices, aromatic, drug and pharmaceutical crops
+  0129  Growing of other perennial crops
+  0130  Plant propagation
+  0141  Raising of cattle and buffaloes
+  0142  Raising of horses and other equines
+  0143  Raising of camels and camelids
+  0144  Raising of sheep and goats
+  0145  Raising of swine and pigs
+  0146  Raising of poultry
+  0149  Raising of other animals
+  0150  Mixed farming
+  0161  Support activities for crop production
+  0162  Support activities for animal production
+  0163  Post-harvest crop activities
+  0164  Seed processing for propagation
+  0170  Hunting, trapping and related service activities
+
+## DIV 02 [A] Forestry and logging
+  0210  Silviculture and other forestry activities
+  0220  Logging
+  0230  Gathering of non-wood forest products
+  0240  Support services to forestry
+
+## DIV 03 [A] Fishing and aquaculture
+  0311  Marine fishing
+  0312  Freshwater fishing
+  0321  Marine aquaculture
+  0322  Freshwater aquaculture
+  0330  Support activities for fishing and aquaculture
+
+## DIV 05 [B] Mining of coal and lignite
+  0510  Mining of hard coal
+  0520  Mining of lignite
+
+## DIV 06 [B] Extraction of crude petroleum and natural gas
+  0610  Extraction of crude petroleum
+  0620  Extraction of natural gas
+
+## DIV 07 [B] Mining of metal ores
+  0710  Mining of iron ores
+  0721  Mining of uranium and thorium ores
+  0729  Mining of other non-ferrous metal ores
+
+## DIV 08 [B] Other mining and quarrying
+  0810  Quarrying of stone, sand and clay
+  0891  Mining of chemical and fertilizer minerals
+  0892  Extraction of peat
+  0893  Extraction of salt
+  0899  Other mining and quarrying n.e.c.
+
+## DIV 09 [B] Mining support service activities
+  0910  Support activities for petroleum and natural gas extraction
+  0990  Support activities for other mining and quarrying
+
+## DIV 10 [C] Manufacture of food products
+  1010  Processing and preserving of meat
+  1020  Processing and preserving of fish, crustaceans and molluscs
+  1030  Processing and preserving of fruit and vegetables
+  1040  Manufacture of vegetable and animal oils and fats
+  1050  Manufacture of dairy products
+  1061  Manufacture of grain mill products
+  1062  Manufacture of starches and starch products
+  1071  Manufacture of bakery products
+  1072  Manufacture of sugar
+  1073  Manufacture of cocoa, chocolate and sugar confectionery
+  1074  Manufacture of macaroni, noodles, couscous and similar farinaceous products
+  1075  Manufacture of prepared meals and dishes
+  1076  Processing of coffee and tea
+  1079  Manufacture of other food products n.e.c.
+  1080  Manufacture of prepared animal feeds
+
+## DIV 11 [C] Manufacture of beverages
+  1101  Distilling, rectifying and blending of spirits
+  1102  Manufacture of wines
+  1103  Manufacture of beer
+  1104  Manufacture of malt
+  1105  Manufacture of soft drinks; production of mineral waters and other bottled waters
+
+## DIV 12 [C] Manufacture of tobacco products
+  1200  Manufacture of tobacco products
+
+## DIV 13 [C] Manufacture of textiles
+  1311  Preparation and spinning of textile fibres
+  1312  Weaving of textiles
+  1313  Finishing of textiles
+  1391  Manufacture of knitted and crocheted fabrics
+  1392  Manufacture of made-up textile articles, except apparel
+  1393  Manufacture of carpets and rugs
+  1394  Manufacture of cordage, rope, twine and netting
+  1399  Manufacture of other textiles n.e.c.
+
+## DIV 14 [C] Manufacture of wearing apparel
+  1410  Manufacture of wearing apparel, except fur apparel
+  1420  Manufacture of articles of fur
+  1430  Manufacture of knitted and crocheted apparel
+
+## DIV 15 [C] Manufacture of leather and related products
+  1511  Tanning and dressing of leather; dressing and dyeing of fur
+  1512  Manufacture of luggage, handbags, and the like, saddlery and harness of any material
+  1520  Manufacture of footwear
+
+## DIV 16 [C] Manufacture of wood and products of wood and cork, except furniture; M
+  1610  Sawmilling and planing of wood
+  1621  Manufacture of veneer sheets and wood-based panels
+  1622  Manufacture of builders' carpentry and joinery
+  1623  Manufacture of wooden containers
+  1629  Manufacture of other products of wood; manufacture of articles of cork, straw and plaiting mate
+
+## DIV 17 [C] Manufacture of paper and paper products
+  1701  Manufacture of pulp, paper and paperboard
+  1702  Manufacture of corrugated paper and paperboard and of containers of paper and paperboard
+  1709  Manufacture of other articles of paper and paperboard
+
+## DIV 18 [C] Printing and reproduction of recorded media
+  1811  Printing
+  1812  Service activities related to printing
+  1820  Reproduction of recorded media
+
+## DIV 19 [C] Manufacture of coke and refined petroleum products
+  1910  Manufacture of coke oven products
+  1920  Manufacture of refined petroleum products; manufacture of fossil fuel products
+
+## DIV 20 [C] Manufacture of Chemical and Chemical Products
+  2011  Manufacture of basic chemicals
+  2012  Manufacture of fertilizers and nitrogen compounds
+  2013  Manufacture of plastics and synthetic rubber in primary forms
+  2021  Manufacture of pesticides and other agrochemical products
+  2022  Manufacture of paints, varnishes and similar coatings, printing ink and mastics
+  2023  Manufacture of soap and detergents, cleaning and polishing preparations, perfumes and toilet pr
+  2029  Manufacture of other chemical products n.e.c.
+  2030  Manufacture of man-made fibres
+
+## DIV 21 [C] Manufacture of basic pharmaceutical products and pharmaceutical prepar
+  2100  Manufacture of pharmaceuticals, medicinal chemical and botanical products
+
+## DIV 22 [C] Manufacture of rubber and plastic products
+  2211  Manufacture of rubber tyres and tubes; retreading and rebuilding of rubber tyres
+  2219  Manufacture of other rubber products
+  2220  Manufacture of plastic products
+
+## DIV 23 [C] Manufacture of other non-metallic mineral products
+  2310  Manufacture of glass and glass products
+  2391  Manufacture of refractory products This calss includes manufacture of refractory products wich 
+  2392  Manufacture of clay building materials
+  2393  Manufacture of other porcelain and ceramic products
+  2394  Manufacture of cement, lime and plaster
+  2395  Manufacture of articles of concrete, cement and plaster
+  2396  Cutting, shaping and finishing of stone
+  2399  Manufacture of other non-metallic mineral products n.e.c.
+
+## DIV 24 [C] Manufacture of basic metals
+  2410  Manufacture of basic iron and steel
+  2420  Manufacture of basic precious and other non-ferrous metals
+  2431  Casting of iron and steel
+  2432  Casting of non-ferrous metals
+
+## DIV 25 [C] Manufacture of fabricated metal products, except machinery and equipme
+  2511  Manufacture of structural metal products
+  2512  Manufacture of tanks, reservoirs and containers of metal
+  2513  Manufacture of steam generators, except central heating hot water boilers
+  2520  Manufacture of weapons and ammunition
+  2591  Forging, pressing, stamping and roll-forming of metal; powder metallurgy
+  2592  Treatment and coating of metals; machining
+  2593  Manufacture of cutlery, hand tools and general hardware
+  2599  Manufacture of other fabricated metal products n.e.c.
+
+## DIV 26 [C] Manufacture of computer, electronic and optical products
+  2611  Manufacture of solar cells, solar panels and photovoltaic inverters
+  2619  Manufacture of other electronic components and boards
+  2620  Manufacture of computers and peripheral equipment
+  2630  Manufacture of communication equipment
+  2640  Manufacture of consumer electronics
+  2651  Manufacture of measuring, testing, navigating and control equipment
+  2652  Manufacture of watches and clocks
+  2660  Manufacture of irradiation, electromedical and electrotherapeutic equipment
+  2670  Manufacture of optical instruments and photographic equipment
+  2680  Manufacture of magnetic and optical media
+
+## DIV 27 [C] Manufacture of electrical equipment
+  2710  Manufacture of electric motors, generators, transformers and electricity distribution and contr
+  2720  Manufacture of batteries and accumulators
+  2731  Manufacture of fibre optic cables
+  2732  Manufacture of other electronic and electric wires and cables
+  2733  Manufacture of wiring devices
+  2740  Manufacture of lighting equipment
+  2750  Manufacture of domestic appliances
+  2790  Manufacture of other electrical equipment
+
+## DIV 28 [C] Manufacture of machinery and equipment n.e.c.
+  2811  Manufacture of engines and turbines, except aircraft, vehicle and cycle engines
+  2812  Manufacture of fluid power equipment
+  2813  Manufacture of other pumps, compressors, taps and valves
+  2814  Manufacture of bearings, gears, gearing and driving elements
+  2815  Manufacture of ovens, furnaces and permanent household heating equipment
+  2816  Manufacture of lifting and handling equipment
+  2817  Manufacture of office machinery and equipment (except computers and peripheral equipment)
+  2818  Manufacture of power-driven hand tools
+  2819  Manufacture of other general-purpose machinery
+  2821  Manufacture of agricultural and forestry machinery
+  2822  Manufacture of metal-forming machinery and machine tools
+  2823  Manufacture of machinery for metallurgy
+  2824  Manufacture of machinery for mining, quarrying and construction
+  2825  Manufacture of machinery for food, beverage and tobacco processing
+  2826  Manufacture of machinery for textile, apparel and leather production 100
+  2829  Manufacture of other special-purpose machinery
+
+## DIV 29 [C] Manufacture of motor vehicles, trailers and semi-trailers
+  2910  Manufacture of motor vehicles
+  2920  Manufacture of bodies (coachwork) for motor vehicles; manufacture of trailers and semi-trailers
+  2930  Manufacture of parts and accessories for motor vehicles
+
+## DIV 30 [C] Manufacture of other transport equipment
+  3011  Building of ships and floating structures
+  3012  Building of pleasure and sporting boats
+  3020  Manufacture of railway locomotives and rolling stock
+  3030  Manufacture of air and spacecraft and related machinery
+  3040  Manufacture of military fighting vehicles
+  3091  Manufacture of motorcycles
+  3092  Manufacture of bicycles and invalid carriages
+  3099  Manufacture of other transport equipment n.e.c.
+
+## DIV 31 [C] Manufacture of furniture
+  3101  Manufacture of wooden furniture
+  3102  Manufacture of other furniture
+
+## DIV 32 [C] Other manufacturing
+  3211  Manufacture of jewellery and related articles 109
+  3212  Manufacture of imitation jewellery and related articles
+  3220  Manufacture of musical instruments
+  3230  Manufacture of sports goods
+  3240  Manufacture of games and toys
+  3250  Manufacture of medical and dental instruments and supplies
+  3290  Other manufacturing n.e.c.
+
+## DIV 33 [C] Repair, maintenance and installation of machinery and equipment
+  3311  Repair and maintenance of fabricated metal products
+  3312  Repair and maintenance of machinery
+  3313  Repair and maintenance of electronic and optical equipment 115
+  3314  Repair and maintenance of electrical equipment
+  3315  Repair and maintenance of transport equipment, except motor vehicles
+  3319  Repair and maintenance of other equipment
+  3320  Installation of industrial machinery and equipment
+
+## DIV 35 [D] Electricity, gas, steam and air conditioning supply
+  3511  Electric power generation activities from non- renewable sources
+  3512  Electric power generation activities from renewable sources
+  3513  Electric power transmission and distribution activities
+  3520  Manufacture of gas; distribution of gaseous fuels through mains
+  3530  Steam and air conditioning supply
+  3540  Activities of brokers and agents for electric power and natural gas
+
+## DIV 36 [E] Water collection, treatment and supply
+  3600  Water collection, treatment and supply
+
+## DIV 37 [E] Sewerage
+  3700  Sewerage
+
+## DIV 38 [E] Waste collection, treatment and disposal, and recovery activities
+  3811  Collection of non-hazardous waste
+  3812  Collection of hazardous waste
+  3821  Treatment and disposal of non-hazardous waste
+  3822  Treatment and disposal of hazardous waste
+  3830  Materials and other waste recovery
+
+## DIV 39 [E] Remediation and other waste management service activities
+  3900  Remediation and other waste management service activities
+
+## DIV 41 [F] Construction of residential and non-residential buildings
+  4100  Construction of residential and non-residential buildings
+
+## DIV 42 [F] Civil engineering
+  4210  Construction of roads and railways
+  4220  Construction of utility projects
+  4290  Construction of other civil engineering projects
+
+## DIV 43 [F] Specialized construction activities
+  4311  Demolition
+  4312  Site preparation
+  4321  Electrical installation
+  4322  Plumbing, heat and air-conditioning installation
+  4329  Other construction installation
+  4330  Building completion and finishing
+  4340  Intermediation service activities for specialized construction
+  4390  Other specialized construction activities
+
+## DIV 46 [G] Wholesale trade
+  4610  Wholesale on a fee or contract basis
+  4620  Wholesale of agricultural raw materials and live animals
+  4630  Wholesale of food, beverages and tobacco 131
+  4641  Wholesale of textiles, clothing and footwear
+  4642  Wholesale of household, office and shop furniture, carpets and lighting equipment
+  4649  Wholesale of other household goods
+  4651  Wholesale of computers, computer peripheral equipment and software
+  4652  Wholesale of electronic and telecommunications equipment and parts
+  4653  Wholesale of agricultural machinery, equipment and supplies
+  4659  Wholesale of other machinery and equipment
+  4661  Wholesale of motor vehicles
+  4662  Wholesale of motor vehicle parts and accessories
+  4663  Wholesale of motorcycles, motorcycle parts and accessories
+  4671  Wholesale of solid, liquid and gaseous fuels and related products
+  4672  Wholesale of metals and metal ores
+  4673  Wholesale of construction materials, hardware, plumbing and heating equipment and supplies
+  4679  Wholesale of chemicals, waste and scrap and other products n.e.c.
+  4690  Non-specialized wholesale trade
+
+## DIV 47 [G] Retail trade 138
+  4711  Non-specialized retail sale with food, beverages or tobacco predominating
+  4719  Other non-specialized retail sale
+  4721  Retail sale of food
+  4722  Retail sale of beverages
+  4723  Retail sale of tobacco products
+  4730  Retail sale of automotive fuel
+  4740  Retail sale of information and communication equipment
+  4751  Retail sale of textiles
+  4752  Retail sale of hardware, building materials, paints and glass
+  4753  Retail sale of carpets, rugs, wall and floor coverings
+  4759  Retail sale of electrical household appliances, furniture, lighting equipment and other househo
+  4761  Retail sale of books, newspapers, stationery and office supplies
+  4762  Retail sale of sporting equipment 142
+  4763  Retail sale of games and toys
+  4769  Retail sale of cultural and recreational goods n.e.c.
+  4771  Retail sale of clothing, footwear and leather articles
+  4772  Retail sale of pharmaceutical and medical goods, cosmetic and toilet articles
+  4773  Retail sale of other new goods n.e.c.
+  4774  Retail sale of second-hand goods
+  4781  Retail sale of motor vehicles
+  4782  Retail sale of motor vehicle parts and accessories
+  4783  Retail sale of motorcycles, motorcycle parts and accessories
+  4790  Intermediation service activities for retail sale
+
+## DIV 49 [H] Land transport and transport via pipelines
+  4911  Passenger rail transport, interurban
+  4912  Freight rail transport
+  4921  Urban and suburban passenger land transport
+  4922  Other passenger land transport
+  4923  Freight transport by road
+  4930  Transport via pipeline
+
+## DIV 50 [H] Water transport
+  5011  Sea and coastal passenger water transport
+  5012  Sea and coastal freight water transport
+  5021  Inland passenger water transport
+  5022  Inland freight water transport
+
+## DIV 51 [H] Air Transport
+  5110  Passenger air transport
+  5120  Freight air transport
+
+## DIV 52 [H] Warehousing and support activities for transportation
+  5210  Warehousing and storage
+  5221  Service activities incidental to land transportation
+  5222  Service activities incidental to water transportation
+  5223  Service activities incidental to air transportation
+  5224  Cargo handling
+  5229  Other support activities for transportation
+  5231  Intermediation service activities for freight transportation
+  5232  Intermediation service activities for passenger transportation
+
+## DIV 53 [H] Postal and courier activities
+  5310  Postal activities
+  5320  Courier activities
+  5330  Intermediation service activities for postal and courier activities
+
+## DIV 55 [I] Accommodation 154
+  5510  Hotels and similar accommodation activities
+  5520  Other short-term accommodation activities
+  5530  Camping grounds, recreational vehicle parks and trailer parks
+  5540  Intermediation service activities for accommodation
+  5590  Other accommodation n.e.c.
+
+## DIV 56 [I] Food and beverage service activities
+  5610  Restaurants and mobile food service activities
+  5621  Event catering activities 157
+  5629  Other food service activities
+  5630  Beverage serving activities
+  5640  Intermediation service activities for food and beverage services activities
+
+## DIV 58 [J] Publishing activities
+  5811  Publishing of books
+  5812  Publishing of newspapers
+  5813  Publishing of journals and periodicals
+  5819  Other publishing activities
+  5821  Publishing of video games
+  5829  Other software publishing
+
+## DIV 59 [J] Motion picture, video and television programme production, sound recor
+  5911  Motion picture, video and television programme production activities
+  5912  Motion picture, video and television programme post-production activities
+  5913  Motion picture, video and television programme distribution activities
+  5914  Motion picture projection activities
+  5920  Sound recording and music publishing activities
+
+## DIV 60 [J] Programming, broadcasting, news agency and other content distribution 
+  6010  Radio broadcasting and audio distribution activities
+  6020  Television programming, broadcasting and video distribution activities
+  6031  News agency activities
+  6039  Social network sites and other content distribution activities
+
+## DIV 61 [K] Telecommunications
+  6110  Wired, wireless, and satellite telecommunication activities
+  6120  Telecommunication reselling activities and intermediation           service       activities   
+  6190  Other telecommunication activities
+
+## DIV 62 [K] Computer programming, consultancy and related activities
+  6211  Development of video games, video game software, and video game software tools
+  6219  Other computer programming activities
+  6220  Computer consultancy and computer facilities management activities
+  6290  Other information technology and computer service activities
+
+## DIV 63 [K] Computing infrastructure, data processing, hosting, and other informat
+  6310  Computing infrastructure, data processing, hosting and related activities
+  6390  Web search portals activities and other information service activities
+
+## DIV 64 [L] Financial service activities, except insurance and pension funding
+  6411  Central banking
+  6419  Other monetary intermediation
+  6421  Activities of holding companies
+  6422  Activities of financing conduits
+  6431  Activities of money market funds
+  6432  Activities of non- money market funds
+  6433  Activities of trust, estate and agency accounts
+  6491  Financial Leasing
+  6492  International trade financing activities
+  6493  Factoring Activities
+  6494  Securitisation
+  6495  Other credit granting activities
+  6499  Other financial service activities n.e.c., except insurance and pension funding activities
+
+## DIV 65 [L] Insurance, reinsurance and pension funding, except compulsory social s
+  6511  Life insurance
+  6512  Non-life insurance
+  6520  Reinsurance
+  6530  Pension funding
+
+## DIV 66 [L] Activities auxiliary to financial service and insurance activities
+  6611  Administration of financial markets
+  6612  Security and commodity contracts brokerage
+  6619  Other activities auxiliary to financial service activities, except insurance and pension fundin
+  6621  Risk and damage evaluation
+  6622  Activities of insurance agents and brokers
+  6629  Other activities auxiliary to insurance and pension funding
+  6630  Fund management activities
+
+## DIV 68 [M] Real estate activities
+  6810  Real estate activities with own or leased property
+  6821  Intermediation service activities for real estate
+  6829  Other real estate activities on a fee or contract basis
+
+## DIV 69 [N] Legal and accounting activities
+  6910  Legal activities
+  6920  Accounting, bookkeeping and auditing activities; tax consultancy
+
+## DIV 70 [N] Activities of head offices; management consultancy activities
+  7010  Activities of head offices
+  7020  Business and other management consultancy activities
+
+## DIV 71 [N] Architectural and engineering activities; technical testing and analys
+  7110  Architectural and engineering, and related technical consultancy activities
+  7120  Technical testing and analysis
+
+## DIV 72 [N] Scientific research and development
+  7210  Research and experimental development on natural sciences and engineering
+  7220  Research and experimental development on social sciences and humanities
+
+## DIV 73 [N] Activities of advertising, market research and public relations
+  7310  Advertising activities
+  7320  Market research and public opinion polling activities
+  7330  Public relations activities
+
+## DIV 74 [N] Other professional, scientific and technical activities
+  7410  Specialized design activities
+  7420  Photographic activities
+  7430  Translation and interpretation activities 187
+  7491  Patent brokering and marketing service activities
+  7499  All other professional, scientific and technical activities n.e.c.
+
+## DIV 75 [N] Veterinary activities
+  7500  Veterinary activities
+
+## DIV 77 [O] Rental and leasing activities
+  7710  Rental and leasing of motor vehicles
+  7721  Rental and leasing of recreational and sports goods
+  7729  Rental and leasing of other personal and household goods
+  7730  Rental and leasing of other machinery, equipment and tangible goods
+  7740  Leasing of intellectual property and similar products, except copyrighted works
+  7751  Intermediation service activities for rental and leasing of cars, motorhomes and trailers
+  7752  Intermediation service activities for rental and leasing of other tangible goods and non-financ
+
+## DIV 78 [O] Employment activities
+  7810  Activities of employment placement agencies
+  7820  Temporary employment agency activities and other human resource provisions
+
+## DIV 79 [O] Travel agency, tour operator, and other travel related activities
+  7911  Travel agency activities
+  7912  Tour operator activities
+  7990  Other travel related activities
+
+## DIV 80 [O] Investigation and security activities
+  8011  Investigation and private security activities
+  8019  Security activities n.e.c
+
+## DIV 81 [O] Services to buildings and landscape activities
+  8110  Combined facilities support activities
+  8121  General cleaning of buildings
+  8129  Other Cleaning activities
+  8130  Landscape service activities
+
+## DIV 82 [O] Office administrative, office support and other business support activ
+  8210  Office administrative and support activities 197
+  8220  Activities of call centres
+  8230  Organization of conventions and trade shows
+  8240  Intermediation service activities for business support       activities    n.e.c.,    except   
+  8291  Activities of collection agencies and credit bureaus
+  8292  Packaging Activities
+  8299  Other business support activities n.e.c
+
+## DIV 84 [P] Public administration and defence; compulsory social security
+  8411  General public administration activities
+  8412  Regulation of the activities of providing health care, education, cultural services and other s
+  8413  Regulation of the activities of providing environmental services
+  8414  Regulation of and contribution to more efficient operation of businesses
+  8421  Foreign affairs
+  8422  Defence activities
+  8423  Public order and safety activities
+  8430  Compulsory social security activities
+
+## DIV 85 [Q] Education
+  8510  Pre-primary education
+  8520  Primary Education
+  8531  General Secondary Education
+  8532  Vocational Secondary Education
+  8533  Post-secondary non-tertiary education
+  8540  Tertiary Education
+  8551  Sports and Recreation Education
+  8552  Cultural Education
+  8553  Driving School Activities
+  8559  Other education n.e.c
+  8561  Intermediation service activities for courses and tutors
+  8569  Other educational support activities
+
+## DIV 86 [R] Human health activities
+  8610  Hospital activities
+  8620  Medical and dental practice activities
+  8691  Intermediation service activities for medical, dental, and other human health services
+  8699  Other human health activities n.e.c
+
+## DIV 87 [R] Residential care activities
+  8710  Residential nursing care activities
+  8720  Residential care activities for persons living with or having a diagnosis of a mental illness o
+  8730  Residential care activities for older persons or persons with physical disabilities
+  8791  Intermediation service activities for residential care activities
+  8799  Other residential care activities n.e.c.
+
+## DIV 88 [R] Social work activities without accommodation
+  8810  Social work activities without accommodation for older persons or persons with disabilities
+  8890  Other social work activities without accommodation
+
+## DIV 90 [S] Arts creation and performing arts activities
+  9011  Literary creation and musical composition activities
+  9012  Visual arts creation activities
+  9013  Other arts creation activities
+  9020  Activities of performing arts
+  9031  Operation of arts facilities and sites
+  9039  Other support activities to arts creation and performing arts
+
+## DIV 91 [S] Library, archives, museum and other cultural activities
+  9111  Library activities
+  9112  Archive activities Archive activities include the activities carried out by archival services o
+  9121  Museum and collection activities
+  9122  Historical site and monument activities
+  9130  Conservation, restoration and other support activities for cultural heritage
+  9141  Botanical and zoological garden activities
+  9142  Nature reserve activities
+
+## DIV 92 [S] Gambling and betting activities
+  9200  Gambling and betting activities
+
+## DIV 93 [S] Sports activities and amusement and recreation activities
+  9311  Operation of sports facilities
+  9312  Activities of sports clubs
+  9319  Other sports activities 221
+  9321  Activities of amusement parks and theme parks
+  9329  Other amusement and recreation activities
+
+## DIV 94 [T] Activities of membership organisations
+  9411  Activities of business and employers membership organizations
+  9412  Activities of professional membership organisations
+  9420  Activities of trade unions
+  9491  Activities of religious organizations
+  9492  Activities of political organizations
+  9499  Activities of other membership organizations n.e.c.
+
+## DIV 95 [T] Repair and maintenance of computers, personal and household goods, and
+  9510  Repair and maintenance of computers and communication equipment
+  9521  Repair and maintenance of consumer electronics
+  9522  Repair and maintenance of household appliances and home and garden equipment
+  9523  Repair and maintenance of footwear and leather goods
+  9524  Repair and maintenance of furniture and home furnishings
+  9529  Repair and maintenance of other personal and household goods
+  9531  Repair and maintenance of motor vehicles
+  9532  Repair and maintenance of motorcycles
+  9540  Intermediation service activities for repair and maintenance of computers, personal and househo
+
+## DIV 96 [T] Personal service activities
+  9610  Washing and cleaning of textile and fur products
+  9621  Hairdressing and barber activities
+  9622  Beauty care and other beauty treatment activities
+  9623  Day spa, sauna and steam bath activities
+  9630  Funeral and related activities
+  9640  Intermediation service activities for personal services
+  9690  Other personal service activities n.e.c.
+
+## DIV 97 [U] Activities of households as employers of domestic personnel
+  9700  Activities of households as employers of domestic personnel
+
+## DIV 98 [U] Undifferentiated goods- and services-producing activities of private h
+  9810  Undifferentiated goods-producing activities of private households for own use
+  9820  Undifferentiated service-producing activities of private households for own use
+
+## DIV 99 [U] Activities of extraterritorial organizations and bodies
+  9900  Activities of extraterritorial organizations and bodies

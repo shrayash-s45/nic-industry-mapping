@@ -1,0 +1,1181 @@
+{
+ "summary": {
+  "2004": {
+   "ref": 1717,
+   "lookup": 1717,
+   "common": 1717,
+   "coverage_missing": 0,
+   "orphans": 0,
+   "desc_mismatch": 40,
+   "section_mismatch": 0,
+   "desc_cat": {
+    "lookup_shorter": 37,
+    "ref_shorter": 3,
+    "ref_artifact": 0,
+    "substantive": 0
+   }
+  },
+  "2008": {
+   "ref": 2039,
+   "lookup": 2035,
+   "common": 2035,
+   "coverage_missing": 4,
+   "orphans": 0,
+   "desc_mismatch": 34,
+   "section_mismatch": 0,
+   "desc_cat": {
+    "lookup_shorter": 29,
+    "ref_shorter": 2,
+    "ref_artifact": 2,
+    "substantive": 1
+   }
+  },
+  "2025": {
+   "ref": 2693,
+   "lookup": 2693,
+   "common": 2693,
+   "coverage_missing": 0,
+   "orphans": 0,
+   "desc_mismatch": 110,
+   "section_mismatch": 0,
+   "desc_cat": {
+    "lookup_shorter": 105,
+    "ref_shorter": 3,
+    "ref_artifact": 0,
+    "substantive": 2
+   }
+  }
+ },
+ "details": {
+  "2004": {
+   "coverage_missing": [],
+   "orphans": [],
+   "desc_mismatch": [
+    [
+     "013",
+     "Growing of crops combined with farming of animals (mixed farming). [This class",
+     "Growing of crops combined with farming of animals (mixed farming). [This class includes crop growing in combination with farming of animals such as sheep or meat cattle at mixed activity units with specialisation ratio in either one of less than 66 percent. ( Mixed cropping or mixed livestock units are classified according to their main activity)]",
+     "lookup_shorter"
+    ],
+    [
+     "0130",
+     "Growing of crops combined with farming of animals (mixed farming). [This class",
+     "Growing of crops combined with farming of animals (mixed farming). [This class includes crop growing in combination with farming of animals such as sheep or meat cattle at mixed activity units with specialisation ratio in either one of less than 66 percent. ( Mixed cropping or mixed livestock units are classified according to their main activity)]",
+     "lookup_shorter"
+    ],
+    [
+     "01300",
+     "Growing of crops combined with farming of animals (mixed farming). [This class",
+     "Growing of crops combined with farming of animals (mixed farming). [This class includes crop growing in combination with farming of animals such as sheep or meat cattle at mixed activity units with specialisation ratio in either one of less than 66 percent. ( Mixed cropping or mixed livestock units are classified according to their main activity)]",
+     "lookup_shorter"
+    ],
+    [
+     "13",
+     "MINING OF METAL ORES",
+     "MINING OF METAL ORES [ This Division includes the extraction of metal ores, the term ‘ores’ being applied to metalliferrous minerals associated with the substance in which they occur and with which they are extracted from the mine. Preparation of ores, most important by ‘concentration’, for further metallurgical operations. ]",
+     "lookup_shorter"
+    ],
+    [
+     "15144",
+     "Manufacture of animal oils and fats (Rendering and refining of lard and other animal fats are classified in Class 1511]",
+     "Manufacture of animal oils and fats (Rendering and refining of lard and other animal fats are classified in Class 1511] animal fats are classified in Class 1511]",
+     "lookup_shorter"
+    ],
+    [
+     "15319",
+     "Other grain milling and processing activities like manufacturing of poha/ muri etc,",
+     "Other grain milling and processing activities like manufacturing of poha/ muri etc, n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "17119",
+     "Preparation, spinning and weaving of jute, mesta and other natural fibers including blended natural fibers n.e.c.",
+     "Preparation, spinning and weaving of jute, mesta and other natural fibers including blended natural fibers n.e.c. *Blended yarn/fabrics means, yarn/fabrics containing more than 50% of one fiber.",
+     "lookup_shorter"
+    ],
+    [
+     "23109",
+     "Manufacture of other coke oven products e.g. coal, coal tar and other products",
+     "Manufacture of other coke oven products e.g. coal, coal tar and other products n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "24223",
+     "Manufacture of printing ink (manufacture of writing or drawing ink is classified in sub-class 24299)",
+     "Manufacture of printing ink (manufacture of writing or drawing ink is classified in",
+     "ref_shorter"
+    ],
+    [
+     "24231",
+     "Manufacture of chemical substances used in the manufacture of pharmaceuticals: antibiotics, endocrine products, basic vitamins; opium derivatives; sulpha drugs;",
+     "Manufacture of chemical substances used in the manufacture of pharmaceuticals: antibiotics, endocrine products, basic vitamins; opium derivatives; sulpha drugs; serums and plasmas; salicylic acid, its salts and esters; glycosides and vegetable alkaloids; chemically pure sugar etc.",
+     "lookup_shorter"
+    ],
+    [
+     "24239",
+     "Manufacture of other pharmaceutical and botanical products like hina powder etc.,",
+     "Manufacture of other pharmaceutical and botanical products like hina powder etc., n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "24297",
+     "Manufacture of chemical products or preparations of a kind used in the textiles, paper, leather or like industries",
+     "Manufacture of chemical products or preparations of a kind used in the textiles, paper, leather or like industries paper, leather or like industries",
+     "lookup_shorter"
+    ],
+    [
+     "28139",
+     "Manufacture of other steam generators (except central eating hot water boilers)",
+     "Manufacture of other steam generators (except central eating hot water boilers) n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "29112",
+     "Manufacture of reciprocatory or rotary spark-ignition or compression-ignition internal combustion piston engines for use in moving or stationary applications",
+     "Manufacture of reciprocatory or rotary spark-ignition or compression-ignition internal combustion piston engines for use in moving or stationary applications internal combustion piston engines for use in moving or stationary applications other than for motor-vehicles or aircraft propulsion.",
+     "lookup_shorter"
+    ],
+    [
+     "2926",
+     "Manufacture of machinery for textile, apparel and leather production [This class",
+     "Manufacture of machinery for textile, apparel and leather production [This class includes manufacture of machines for preparing textile fibers, spinning machines, weaving machines (looms) auxiliary machinery, machinery for washing, bleaching, dyeing, dressing, finis hing, sewing machines, machinery for preparing tanning, hides, skin or leather and machinery for making or repairing of foot wears etc.]",
+     "lookup_shorter"
+    ],
+    [
+     "30008",
+     "Manufacture of other office machinery and equipment n.e.c. : machines that sort, wrap or count coins; automatic bank note dispensers; machines that stuff",
+     "Manufacture of other office machinery and equipment n.e.c. : machines that sort, wrap or count coins; automatic bank note dispensers; machines that stuff envelops, sort mail; pencil sharpeners; document shredders; perforating or stapling machines etc.",
+     "lookup_shorter"
+    ],
+    [
+     "31901",
+     "Manufacture of electrical ignition or starling equipment of a kind used for spark ignition or compression ignition internal combustion engines; ignition magnetos,",
+     "Manufacture of electrical ignition or starling equipment of a kind used for spark ignition or compression ignition internal combustion engines; ignition magnetos, ignition or compression ignition internal combustion engines; ignition magnetos, magneto-dynamos, ignition coils, sparkling plugs, glow plugs, starter mo tors, generators (dynamos, alternators), cut-outs, voltage regulators etc.",
+     "lookup_shorter"
+    ],
+    [
+     "32202",
+     "Manufacture of transmission apparatus for radio telephony, radio-telegraphy, whether or not incorporating reception apparatus or sound recording or reproducing apparatus; fixed transmitter and transmitter-receivers radio-telephony apparatus for transport equipment, radio telephones, “facsimile” radiotelegraphic",
+     "Manufacture of transmission apparatus for radio telephony, radio-telegraphy, whether or not incorporating reception apparatus or sound recording or reproducing apparatus; fixed transmitter and transmitter-receivers radio-telephony apparatus for transport equipment, radio telephones, “facsimile” radiotelegraphic apparatus and so forth",
+     "lookup_shorter"
+    ],
+    [
+     "32209",
+     "Manufacture of specialized part and accessories for television and radio transmitters and apparatus for line telephony and line telegraphy,",
+     "Manufacture of specialized part and accessories for television and radio transmitters and apparatus for line telephony and line telegraphy, n.e.c.(manufacture of general purpose parts e.g. primary batteries, installed wires, electronic valves, integrated circuits etc. are classified in the relevant classes).",
+     "lookup_shorter"
+    ],
+    [
+     "33119",
+     "Manufacture of other medical and surgical equipment and orthopaedic appliances,",
+     "Manufacture of other medical and surgical equipment and orthopaedic appliances, n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "33203",
+     "Manufacture of optical instruments such as binoculars, monoculors, other optical telescopes and their mountings; optical astronomical instruments; compound",
+     "Manufacture of optical instruments such as binoculars, monoculors, other optical telescopes and their mountings; optical astronomical instruments; compound optical microscopes; including those for photomicrography and micro-projection; other optical appliances and instruments",
+     "lookup_shorter"
+    ],
+    [
+     "371",
+     "Recycling of metal waste and scrap [from rejected aluminum, utensil, containers and other used metallic items etc. Collection of metal waste and scrap for",
+     "Recycling of metal waste and scrap [from rejected aluminum, utensil, containers and other used metallic items etc. Collection of metal waste and scrap for and other used metallic items etc. Collection of metal waste and scrap for recycling is included in 51498.]",
+     "lookup_shorter"
+    ],
+    [
+     "3710",
+     "Recycling of metal waste and scrap [from rejected aluminum, utensil, containers and other used metallic items etc. Collection of metal waste and scrap for",
+     "Recycling of metal waste and scrap [from rejected aluminum, utensil, containers and other used metallic items etc. Collection of metal waste and scrap for and other used metallic items etc. Collection of metal waste and scrap for recycling is included in 51498.]",
+     "lookup_shorter"
+    ],
+    [
+     "37100",
+     "Recycling of metal waste and scrap [from rejected aluminum, utensil, containers and other used metallic items etc. Collection of metal waste and scrap for",
+     "Recycling of metal waste and scrap [from rejected aluminum, utensil, containers and other used metallic items etc. Collection of metal waste and scrap for and other used metallic items etc. Collection of metal waste and scrap for recycling is included in 51498.]",
+     "lookup_shorter"
+    ],
+    [
+     "505",
+     "Retail sale of automotive fuel [ includes the activity of petrol filling stations.",
+     "Retail sale of automotive fuel [ includes the activity of petrol filling stations. This activity is often combined with sales of lubricating products, cleaning and all other kinds of products for motor vehicles. If the main object, however, is the sale of automotive fuel or lubricants, they remain classified here.]",
+     "lookup_shorter"
+    ],
+    [
+     "5050",
+     "Retail sale of automotive fuel [ includes the activity of petrol filling stations.",
+     "Retail sale of automotive fuel [ includes the activity of petrol filling stations. This activity is often combined with sales of lubricating products, cleaning and all other kinds of products for motor vehicles. If the main object, however, is the sale of automotive fuel or lubricants, they remain classified here.]",
+     "lookup_shorter"
+    ],
+    [
+     "50500",
+     "Retail sale of automotive fuel [ includes the activity of petrol filling stations.",
+     "Retail sale of automotive fuel [ includes the activity of petrol filling stations. This activity is often combined with sales of lubricating products, cleaning and all other kinds of products for motor vehicles. If the main object, however, is the sale of automotive fuel or lubricants, they remain classified here.]",
+     "lookup_shorter"
+    ],
+    [
+     "552",
+     "Restaurants, bars and canteens [ Sales through vending machines is classified in Sub-class 52599]",
+     "Restaurants, bars and canteens [ Sales through vending machines is classified in",
+     "ref_shorter"
+    ],
+    [
+     "5520",
+     "Restaurants, bars and canteens [ Sales through vending machines is classified in Sub-class 52599]",
+     "Restaurants, bars and canteens [ Sales through vending machines is classified in",
+     "ref_shorter"
+    ],
+    [
+     "6309",
+     "Activities of other transport agencies [Includes forwarding of freight, organisation or arrangement of transport on behalf of the shipper or consignee, receiving and acceptance of freight, transportation document preparation, consolidation and break bulk of freight, freight brokerage, custom house brokerage, bill auditing and freight rate information, brokerage for ship and aircraft space, packing and crating and unpacking and de-crating, weighing and sampling of freight etc. This also",
+     "Activities of other transport agencies [Includes forwarding of freight, organisation or arrangement of transport on behalf of the shipper or consignee, receiving and acceptance of freight, transportation document preparation, consolidation and break bulk of freight, freight brokerage, custom house brokerage, bill auditing and freight rate information, brokerage for ship and aircraft space, packing and crating and unpacking and de-crating, weighing and sampling of freight etc. This also includes the services provided by chauffeurs and personal car drivers.]",
+     "lookup_shorter"
+    ],
+    [
+     "63090",
+     "Activities of other transport agencies [Includes forwarding of freight, organisation or arrangement of transport on behalf of the shipper or consignee, receiving and acceptance of freight, transportation document preparation, consolidation and break bulk of freight, freight brokerage, custom house brokerage, bill auditing and freight rate information, brokerage for ship and aircraft space, packing and crating and unpacking and de-crating, weighing and sampling of freight etc. This also",
+     "Activities of other transport agencies [Includes forwarding of freight, organisation or arrangement of transport on behalf of the shipper or consignee, receiving and acceptance of freight, transportation document preparation, consolidation and break bulk of freight, freight brokerage, custom house brokerage, bill auditing and freight rate information, brokerage for ship and aircraft space, packing and crating and unpacking and de-crating, weighing and sampling of freight etc. This also includes the services provided by chauffeurs and personal car drivers.]",
+     "lookup_shorter"
+    ],
+    [
+     "6599",
+     "Other financial intermediation n.e.c. [This class includes other financial intermediation primarily concerned with distributing funds other than by making loans. This includes investment in securities including dealing for own account by",
+     "Other financial intermediation n.e.c. [This class includes other financial intermediation primarily concerned with distributing funds other than by making loans. This includes investment in securities including dealing for own account by securities dealers.(Security dealing on behalf of others is classified in class 6712)]",
+     "lookup_shorter"
+    ],
+    [
+     "7111",
+     "Renting of land transport equipment [Renting without operator of all kinds of land transport equipment e.g. railroad vehicles cars trucks, trailers and semi - trailers, motor cycles, scooters, including that of containers, caravans and campers.(Renting and leasing of vehicles or trucks with driver is classified in class",
+     "Renting of land transport equipment [Renting without operator of all kinds of land transport equipment e.g. railroad vehicles cars trucks, trailers and semi - trailers, motor cycles, scooters, including that of containers, caravans and campers.(Renting and leasing of vehicles or trucks with driver is classified in class 6022 and 6023 respectively. Renting of bicycles is classified in class 7130)].",
+     "lookup_shorter"
+    ],
+    [
+     "71110",
+     "Renting of land transport equipment [Renting without operator of all kinds of land transport equipment e.g. railroad vehicles cars trucks, trailers and semi - trailers, motor cycles, scooters, including that of containers, caravans and campers.(Renting and leasing of vehicles or trucks with driver is classified in class",
+     "Renting of land transport equipment [Renting without operator of all kinds of land transport equipment e.g. railroad vehicles cars trucks, trailers and semi - trailers, motor cycles, scooters, including that of containers, caravans and campers.(Renting and leasing of vehicles or trucks with driver is classified in class 6022 and 6023 respectively. Renting of bicycles is classified in class 7130)].",
+     "lookup_shorter"
+    ],
+    [
+     "721",
+     "Hardware consultancy.[This class includes consultancy on type and configuration of hardware with or without associated software application.(Similar activities",
+     "Hardware consultancy.[This class includes consultancy on type and configuration of hardware with or without associated software application.(Similar activities of hardware with or without associated software application.(Similar activities carried out by units selling computers are classified in class 3000)].",
+     "lookup_shorter"
+    ],
+    [
+     "7210",
+     "Hardware consultancy.[This class includes consultancy on type and configuration of hardware with or without associated software application.(Similar activities",
+     "Hardware consultancy.[This class includes consultancy on type and configuration of hardware with or without associated software application.(Similar activities of hardware with or without associated software application.(Similar activities carried out by units selling computers are classified in class 3000)].",
+     "lookup_shorter"
+    ],
+    [
+     "72100",
+     "Hardware consultancy.[This class includes consultancy on type and configuration of hardware with or without associated software application.(Similar activities",
+     "Hardware consultancy.[This class includes consultancy on type and configuration of hardware with or without associated software application.(Similar activities of hardware with or without associated software application.(Similar activities carried out by units selling computers are classified in class 3000)].",
+     "lookup_shorter"
+    ],
+    [
+     "970",
+     "Undifferenciated service-producing activities of private households for own use. [Includes the undifferenciated subsistence. [Includes the undifferenciated subsistence service-producing activities of households. These activities include cooking, teaching, caring for household members and other services produced by the household for its own subsistence. In application, if households are also engaged in the production of multiple goods for subsistence purposes, they are classified to the undifferenciated subsistence service-producing activities of",
+     "Undifferenciated service-producing activities of private households for own use. [Includes the undifferenciated subsistence. [Includes the undifferenciated subsistence service-producing activities of households. These activities include cooking, teaching, caring for household members and other services produced by the household for its own subsistence. In application, if households are also engaged in the production of multiple goods for subsistence purposes, they are classified to the undifferenciated subsistence service-producing activities of households.]",
+     "lookup_shorter"
+    ],
+    [
+     "9700",
+     "Undifferenciated service-producing activities of private households for own use. [Includes the undifferenciated subsistence. [Includes the undifferenciated subsistence service-producing activities of households. These activities include cooking, teaching, caring for household members and other services produced by the household for its own subsistence. In application, if households are also engaged in the production of multiple goods for subsistence purposes, they are classified to the undifferenciated subsistence service-producing activities of",
+     "Undifferenciated service-producing activities of private households for own use. [Includes the undifferenciated subsistence. [Includes the undifferenciated subsistence service-producing activities of households. These activities include cooking, teaching, caring for household members and other services produced by the household for its own subsistence. In application, if households are also engaged in the production of multiple goods for subsistence purposes, they are classified to the undifferenciated subsistence service-producing activities of households.]",
+     "lookup_shorter"
+    ],
+    [
+     "97000",
+     "Undifferenciated service-producing activities of private households for own use. [Includes the undifferenciated subsistence. [Includes the undifferenciated subsistence service-producing activities of households. These activities include cooking, teaching, caring for household members and other services produced by the household for its own subsistence. In application, if households are also engaged in the production of multiple goods for subsistence purposes, they are classified to the undifferenciated subsistence service-producing activities of",
+     "Undifferenciated service-producing activities of private households for own use. [Includes the undifferenciated subsistence. [Includes the undifferenciated subsistence service-producing activities of households. These activities include cooking, teaching, caring for household members and other services produced by the household for its own subsistence. In application, if households are also engaged in the production of multiple goods for subsistence purposes, they are classified to the undifferenciated subsistence service-producing activities of households.]",
+     "lookup_shorter"
+    ]
+   ],
+   "section_mismatch": []
+  },
+  "2008": {
+   "coverage_missing": [
+    "2920",
+    "45402",
+    "88230",
+    "95494"
+   ],
+   "orphans": [],
+   "desc_mismatch": [
+    [
+     "10109",
+     "Production, processing and preserving of other meat and meat products",
+     "Production, processing and preserving of other meat and meat products n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "15129",
+     "Manufacture of other consumer goods of leather and substitutes of leather",
+     "Manufacture of other consumer goods of leather and substitutes of leather n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "1621",
+     "Manufacture of veneer sheets; manufacture of plywood, laminboard, particle board and other panels and board",
+     "Manufacture of veneer sheets; manufacture of plywood, laminboard,",
+     "ref_shorter"
+    ],
+    [
+     "17021",
+     "Manufacture of corrugated paper and paperboard",
+     "Manufacture of corrugated paper and paperboard 17022Manufacture of corrugated paper board containers 17023Manufacture of card board boxes 17024Manufacture of sacks and bags of paper 17029Manufacture of other containers of paper and paperboard n.e.c.",
+     "ref_artifact"
+    ],
+    [
+     "18",
+     "Printing and reproduction of recorded media (This division",
+     "Printing and reproduction of recorded media (This division excludes publishing activities, see section J for publishing activities",
+     "lookup_shorter"
+    ],
+    [
+     "28249",
+     "Manufacture of other machinery for mining, quarrying and construction",
+     "Manufacture of other machinery for mining, quarrying and construction n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "28269",
+     "Manufacture of other machinery for textiles, apparel and leather production",
+     "Manufacture of other machinery for textiles, apparel and leather production n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "32901",
+     "Manufacture of stationary articles such as pens and pencils of all kinds whether or not mechanical, pencil leads, date, sealing or numbering stamps, hand-operated devices for printing or embossing labels, hand printing sets, prepared typewriter ribbons and inked pads, globes etc.",
+     "Manufacture of stationary articles such as pens and pencils of all kinds whether or not mechanical, pencil leads, date, sealing or numbering stamps, hand-operated devices for printing or embossing labels, hand printing sets, prepared typewriter ribbons and inked pads, globes etc. 32902Manufacture of protective safety equipment (fire-resistant and protective safety clothing, linemen’s safety belts and other belts for occupational use, cork life preservers, plastics hard hats and other personal safety equipment of plastics, fire-fighting protection suits, metal safety headgear and other metal personal safety devices, gas masks etc.)",
+     "ref_artifact"
+    ],
+    [
+     "33133",
+     "Repair and maintenance of optical instruments and equipment of class",
+     "Repair and maintenance of optical instruments and equipment of class 2670",
+     "lookup_shorter"
+    ],
+    [
+     "43302",
+     "Interior completion such as ceilings, wooden wall coverings, movable partitions etc. ; Laying of parquet and other wood floor coverings, carpets and linoleum, wallpaper; tiling with ceramic, concrete or cut stone ceramic etc.",
+     "Interior completion such as ceilings, wooden wall coverings, movable and linoleum, wallpaper; tiling with ceramic, concrete or cut stone ceramic etc.",
+     "substantive"
+    ],
+    [
+     "52220",
+     "Service activities incidental to water transportation",
+     "Service activities incidental to water transportation 100",
+     "lookup_shorter"
+    ],
+    [
+     "55101",
+     "Hotels and Motels, inns, resorts providing short term lodging facilities;",
+     "Hotels and Motels, inns, resorts providing short term lodging facilities; includes accommodation in house boats",
+     "lookup_shorter"
+    ],
+    [
+     "59123",
+     "Post production activities of video production",
+     "Post production activities of video production 104",
+     "lookup_shorter"
+    ],
+    [
+     "62011",
+     "Writing , modifying, testing of computer program to meet the needs of a particular client excluding web-page designing",
+     "Writing , modifying, testing of computer program to meet the needs of a",
+     "ref_shorter"
+    ],
+    [
+     "62020",
+     "Computer consultancy and computer facilities management activities",
+     "Computer consultancy and computer facilities management activities 106",
+     "lookup_shorter"
+    ],
+    [
+     "64191",
+     "Monetary intermediation of commercial banks, saving banks. postal savings bank and discount houses",
+     "Monetary intermediation of commercial banks, saving banks. postal savings bank and discount houses 107",
+     "lookup_shorter"
+    ],
+    [
+     "64990",
+     "Other financial service activities, except insurance and pension funding activities, n.e.c.",
+     "Other financial service activities, except insurance and pension funding activities, n.e.c. 108",
+     "lookup_shorter"
+    ],
+    [
+     "66190",
+     "Activities auxiliary to financial service activities n.e.c.",
+     "Activities auxiliary to financial service activities n.e.c. 109",
+     "lookup_shorter"
+    ],
+    [
+     "68200",
+     "Real estate activities on a fee or contract basis",
+     "Real estate activities on a fee or contract basis 110",
+     "lookup_shorter"
+    ],
+    [
+     "71100",
+     "Architectural and engineering activities and related technical consultancy",
+     "Architectural and engineering activities and related technical consultancy 111",
+     "lookup_shorter"
+    ],
+    [
+     "732",
+     "Market research and public opinion polling",
+     "Market research and public opinion polling 112",
+     "lookup_shorter"
+    ],
+    [
+     "75000",
+     "Veterinary activities",
+     "Veterinary activities 113",
+     "lookup_shorter"
+    ],
+    [
+     "773",
+     "Renting and leasing of other machinery, equipment and tangible goods",
+     "Renting and leasing of other machinery, equipment and tangible goods n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "7730",
+     "Renting and leasing of other machinery, equipment and tangible goods",
+     "Renting and leasing of other machinery, equipment and tangible goods n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "77302",
+     "Renting and operational leasing of agricultural and forestry machinery and equipment without operator",
+     "Renting and operational leasing of agricultural and forestry machinery and equipment without operator 114",
+     "lookup_shorter"
+    ],
+    [
+     "78300",
+     "Human resources provision and management of human resources functions",
+     "Human resources provision and management of human resources functions 115",
+     "lookup_shorter"
+    ],
+    [
+     "829",
+     "Business support service activities n.e.c.",
+     "Business support service activities n.e.c. 117",
+     "lookup_shorter"
+    ],
+    [
+     "85102",
+     "Primary education (education at the first level)",
+     "Primary education (education at the first level) 119",
+     "lookup_shorter"
+    ],
+    [
+     "85420",
+     "Cultural education",
+     "Cultural education 120",
+     "lookup_shorter"
+    ],
+    [
+     "86906",
+     "Activities of independent blood banks",
+     "Activities of independent blood banks 121",
+     "lookup_shorter"
+    ],
+    [
+     "87900",
+     "Other residential care activities n.e.c.",
+     "Other residential care activities n.e.c. 122",
+     "lookup_shorter"
+    ],
+    [
+     "93290",
+     "Other amusement and recreation activities n.e.c.",
+     "Other amusement and recreation activities n.e.c. 124",
+     "lookup_shorter"
+    ],
+    [
+     "96908",
+     "General household maintenance activities like grooming of the floor, dusting, cleaning of utensils etc.",
+     "General household maintenance activities like grooming of the floor, dusting, cleaning of utensils etc. 126",
+     "lookup_shorter"
+    ],
+    [
+     "99000",
+     "Activities of extraterritorial organizations and bodies",
+     "Activities of extraterritorial organizations and bodies 127",
+     "lookup_shorter"
+    ]
+   ],
+   "section_mismatch": []
+  },
+  "2025": {
+   "coverage_missing": [],
+   "orphans": [],
+   "desc_mismatch": [
+    [
+     "104099",
+     "Manufacture of other vegetable oil, animal oil and fats",
+     "Manufacture of other vegetable oil, animal oil and fats n.e.c",
+     "lookup_shorter"
+    ],
+    [
+     "139999",
+     "Manufacture of other textiles n.e.c., including felt, automotive trimmings, pressure sensitive cloth-tape, textiles for blinds and sun blinds, fabrics coated with gum or amylaceous substances (Buckram, etc.), tulles",
+     "Manufacture of other textiles n.e.c., including felt, automotive trimmings, pressure sensitive cloth-tape, textiles for blinds and sun blinds, fabrics coated with gum or amylaceous substances (Buckram, etc.), tulles and other net fabrics, tyre cord fabric of high-tenacity man-made yarn and similar articles",
+     "lookup_shorter"
+    ],
+    [
+     "143099",
+     "Manufacture of other knitted and crocheted apparel",
+     "Manufacture of other knitted and crocheted apparel n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "161099",
+     "Activities related to sawmilling and planing of wood",
+     "Activities related to sawmilling and planing of wood n.e.c., including manufacture of wooden railway sleepers and impregnation or chemical treatment of wood with preservatives or other materials",
+     "lookup_shorter"
+    ],
+    [
+     "162299",
+     "Manufacture of other builders carpentry and joinery",
+     "Manufacture of other builders carpentry and joinery n.e.c. including Manufacture of prefabricated wooden structures and building elements.",
+     "lookup_shorter"
+    ],
+    [
+     "170199",
+     "Manufacture of other primary paper and paperboard",
+     "Manufacture of other primary paper and paperboard n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "170999",
+     "Manufacture of other articles of paper and paperboard",
+     "Manufacture of other articles of paper and paperboard n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "2391",
+     "Manufacture of refractory products",
+     "Manufacture of refractory products This calss includes manufacture of refractory products wich have high temperature withstanding capacity and are composed of materials like fireclay, alumina, and silica and are different from common ceramic and clay products.",
+     "lookup_shorter"
+    ],
+    [
+     "2399",
+     "Manufacture of other non-metallic mineral products",
+     "Manufacture of other non-metallic mineral products n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "239999",
+     "Manufacture of other non-metallic mineral products",
+     "Manufacture of other non-metallic mineral products n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "251199",
+     "Manufacture of tanks, reservoirs and containers of metal",
+     "Manufacture of tanks, reservoirs and containers of metal n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "262099",
+     "Manufacture of computers and peripheral equipment",
+     "Manufacture of computers and peripheral equipment n.e.c. such as computer servers",
+     "lookup_shorter"
+    ],
+    [
+     "265299",
+     "Manufacture of other components for clocks and watches",
+     "Manufacture of other components for clocks and watches n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "281699",
+     "Manufacture of other lifting and handling equipment",
+     "Manufacture of other lifting and handling equipment n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "2826",
+     "Manufacture of machinery for textile, apparel and leather production",
+     "Manufacture of machinery for textile, apparel and leather production 100",
+     "lookup_shorter"
+    ],
+    [
+     "282903",
+     "Manufacture of printing and bookbinding machines and machines for activities supporting printing on a variety of materials (other than textiles)",
+     "Manufacture of printing and bookbinding machines and machines for activities supporting printing on a variety of materials (other than textiles) 101",
+     "lookup_shorter"
+    ],
+    [
+     "291002",
+     "Manufacture of commercial vehicles for passenger transport such as buses, vans and coaches including electric vehicles",
+     "Manufacture of commercial vehicles for passenger transport such as buses, vans and coaches including electric vehicles 102",
+     "lookup_shorter"
+    ],
+    [
+     "302002",
+     "Manufacture of self-propelled railway or tramway coaches, vans and trucks maintenance or service vehicles",
+     "Manufacture of self-propelled railway or tramway coaches, vans and trucks maintenance or service vehicles 105",
+     "lookup_shorter"
+    ],
+    [
+     "302099",
+     "Manufacture of railway locomotives and rolling stock",
+     "Manufacture of railway locomotives and rolling stock n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "303005",
+     "Intercontinental ballistic (ICBM) and similar missiles",
+     "Intercontinental ballistic (ICBM) and similar missiles 106",
+     "lookup_shorter"
+    ],
+    [
+     "303099",
+     "Manufacture of air and spacecraft and related machinery",
+     "Manufacture of air and spacecraft and related machinery n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "3211",
+     "Manufacture of jewellery and related articles",
+     "Manufacture of jewellery and related articles 109",
+     "lookup_shorter"
+    ],
+    [
+     "325003",
+     "Manufacture of medical, surgical, dental or veterinary furniture such as operating tables, examination tables, dentists chairs and similar items",
+     "Manufacture of medical, surgical, dental or veterinary furniture such as operating tables, examination tables, dentists chairs and similar items 112",
+     "lookup_shorter"
+    ],
+    [
+     "325099",
+     "Manufacture of other medical and dental instruments",
+     "Manufacture of other medical and dental instruments n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "329006",
+     "Manufacture of candles, tapers and similar articles",
+     "Manufacture of candles, tapers and similar articles 113",
+     "lookup_shorter"
+    ],
+    [
+     "3313",
+     "Repair and maintenance of electronic and optical equipment",
+     "Repair and maintenance of electronic and optical equipment 115",
+     "lookup_shorter"
+    ],
+    [
+     "351299",
+     "Electric power generation activities using other renewable sources n.e.c.",
+     "Electric power generation activities using other renewable sources n.e.c. 118",
+     "lookup_shorter"
+    ],
+    [
+     "381202",
+     "Collection of E-waste",
+     "Collection of E-waste 122",
+     "lookup_shorter"
+    ],
+    [
+     "382199",
+     "Treatment and disposal of other non-hazardous waste",
+     "Treatment and disposal of other non-hazardous waste n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "410005",
+     "Assembly and erection of prefabricated constructions on the site",
+     "Assembly and erection of prefabricated constructions on the site 125",
+     "lookup_shorter"
+    ],
+    [
+     "422009",
+     "Construction of wind energy plants",
+     "Construction of wind energy plants 126",
+     "lookup_shorter"
+    ],
+    [
+     "429099",
+     "Other construction of other civil engineering projects",
+     "Other construction of other civil engineering projects n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "431203",
+     "Clearing of building sites, earth moving: excavation, landfill, levelling and grading of construction sites, trench digging, rock removal, blasting etc.",
+     "Clearing of building sites, earth moving: excavation, landfill, levelling and grading of construction sites, trench digging, rock removal, blasting etc. 127",
+     "lookup_shorter"
+    ],
+    [
+     "432199",
+     "Other electrical installation, repair and maintenance",
+     "Other electrical installation, repair and maintenance n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "432201",
+     "Installation, repair and maintenance of plumbing for water, gas, and sanitation equipment (excluding hospitals gas fittings)",
+     "Installation, repair and maintenance of plumbing for water, gas, and sanitation equipment (excluding hospitals gas fittings) 128",
+     "lookup_shorter"
+    ],
+    [
+     "433002",
+     "Interior finishing including ceiling, flooring, tiling, partition, wall covering and similar activities",
+     "Interior finishing including ceiling, flooring, tiling,",
+     "ref_shorter"
+    ],
+    [
+     "434",
+     "Intermediation service activities for specialized construction services",
+     "Intermediation service activities for specialized construction services 129",
+     "lookup_shorter"
+    ],
+    [
+     "461003",
+     "Activities of commission agents dealing in wholesale trade in textile, clothing and footwear",
+     "Activities of commission agents dealing in wholesale trade in textile, clothing and footwear 130",
+     "lookup_shorter"
+    ],
+    [
+     "4630",
+     "Wholesale of food, beverages and tobacco",
+     "Wholesale of food, beverages and tobacco 131",
+     "lookup_shorter"
+    ],
+    [
+     "464204",
+     "Wholesale of lights and lighting equipment",
+     "Wholesale of lights and lighting equipment 132",
+     "lookup_shorter"
+    ],
+    [
+     "465",
+     "Wholesale of machinery, equipment and supplies",
+     "Wholesale of machinery, equipment and supplies 133",
+     "lookup_shorter"
+    ],
+    [
+     "465302",
+     "Wholesale of soil preparation, cultivation and harvesting machinery such as ploughs, harrows, seeders, harvesters, threshers and similar articles",
+     "Wholesale of soil preparation, cultivation and harvesting machinery such as ploughs, harrows, seeders, harvesters, threshers and similar articles 134",
+     "lookup_shorter"
+    ],
+    [
+     "465399",
+     "Wholesale of other agricultural equipment and supplies,",
+     "Wholesale of other agricultural equipment and supplies, n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "467101",
+     "Wholesale of solid fuels: such as charcoal, coal, coke, fuel wood, and pellets made from wood or biomass",
+     "Wholesale of solid fuels: such as charcoal, coal, coke, fuel wood, and pellets made from wood or biomass 136",
+     "lookup_shorter"
+    ],
+    [
+     "467309",
+     "Wholesale of wallpaper and floor coverings",
+     "Wholesale of wallpaper and floor coverings 137",
+     "lookup_shorter"
+    ],
+    [
+     "47",
+     "Retail trade",
+     "Retail trade 138",
+     "lookup_shorter"
+    ],
+    [
+     "472201",
+     "Retail sale of alcoholic beverages neither manufactured nor consumed on the premises",
+     "Retail sale of alcoholic beverages neither manufactured nor consumed on the premises 139",
+     "lookup_shorter"
+    ],
+    [
+     "474004",
+     "Retail sale of smartphones, mobile phones and telephones, tablets, smart watches and their accessories such as chargers, hands-free kits, protective film and case",
+     "Retail sale of smartphones, mobile phones and telephones, tablets, smart watches and their accessories such as chargers, hands-free kits, protective film and case 140",
+     "lookup_shorter"
+    ],
+    [
+     "475209",
+     "Retail sale of doors, windows, shutters similar items of any material",
+     "Retail sale of doors, windows, shutters similar items of any material 141",
+     "lookup_shorter"
+    ],
+    [
+     "475999",
+     "Retail sale of other household articles and equipment",
+     "Retail sale of other household articles and equipment n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "4762",
+     "Retail sale of sporting equipment",
+     "Retail sale of sporting equipment 142",
+     "lookup_shorter"
+    ],
+    [
+     "476903",
+     "Retail activities of commercial art galleries",
+     "Retail activities of commercial art galleries 143",
+     "lookup_shorter"
+    ],
+    [
+     "477199",
+     "Retail sale of other clothing, footwear and leather articles",
+     "Retail sale of other clothing, footwear and leather articles n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "477308",
+     "Retail sale of prescription glasses along with frames",
+     "Retail sale of prescription glasses along with frames 144",
+     "lookup_shorter"
+    ],
+    [
+     "478102",
+     "Retail sale of new heavy commercial vehicles for passenger and freight transport such as buses, vans and coaches including electric vehicles",
+     "Retail sale of new heavy commercial vehicles for passenger and freight transport such as buses, vans and coaches including electric vehicles 145",
+     "lookup_shorter"
+    ],
+    [
+     "501103",
+     "Sea and coastal long-distance water transport",
+     "Sea and coastal long-distance water transport 148",
+     "lookup_shorter"
+    ],
+    [
+     "512001",
+     "Freight air transport services",
+     "Freight air transport services 149",
+     "lookup_shorter"
+    ],
+    [
+     "522199",
+     "Other service activities incidental to land transportation",
+     "Other service activities incidental to land transportation n.e.c. 150",
+     "lookup_shorter"
+    ],
+    [
+     "522399",
+     "Other service activities incidental to air transportation",
+     "Other service activities incidental to air transportation n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "522403",
+     "Cargo handling incidental to air transport",
+     "Cargo handling incidental to air transport 151",
+     "lookup_shorter"
+    ],
+    [
+     "523100",
+     "Intermediation service activities for freight transportation",
+     "Intermediation service activities for freight transportation 152",
+     "lookup_shorter"
+    ],
+    [
+     "55",
+     "Accommodation",
+     "Accommodation 154",
+     "lookup_shorter"
+    ],
+    [
+     "551002",
+     "Provision of short-term lodging facilities to members of a particular organisation such as govt. guest houses, company guest houses, circuit houses and similar establishments with reactive customer services",
+     "Provision of short-term lodging facilities to members of a company guest houses, circuit houses and similar establishments with reactive customer services",
+     "substantive"
+    ],
+    [
+     "552002",
+     "Accommodation in guest rooms provided by private households such as homestays, paying guest accommodation without reactive customer services",
+     "Accommodation in guest rooms provided by private households such as homestays, paying guest accommodation without reactive customer services 155",
+     "lookup_shorter"
+    ],
+    [
+     "5621",
+     "Event catering activities",
+     "Event catering activities 157",
+     "lookup_shorter"
+    ],
+    [
+     "581101",
+     "Publishing of books, brochures, leaflets and similar publications, including publishing encyclopaedias (including on CD-ROM)",
+     "Publishing of books, brochures, leaflets and similar publications, including publishing encyclopaedias (including on CD-ROM) 159",
+     "lookup_shorter"
+    ],
+    [
+     "592099",
+     "Other sound recording and music publishing activities",
+     "Other sound recording and music publishing activities n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "601099",
+     "Other radio broadcasting and audio distribution activities n.e.c.",
+     "Other radio broadcasting and audio distribution activities n.e.c. 164",
+     "lookup_shorter"
+    ],
+    [
+     "612099",
+     "Telecommunication reselling activities and intermediation service activities for telecommunication",
+     "Telecommunication reselling activities and intermediation service activities for telecommunication n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "622003",
+     "Provision of on-site management and operation of clients' computer systems and/or data processing facilities (including AMC services), as well as related support services",
+     "Provision of on-site management and operation of clients' computer systems and/or data processing facilities (including AMC services), as well as related support services 168",
+     "lookup_shorter"
+    ],
+    [
+     "639003",
+     "Telephone-based information services such as directory assistance, customer support helplines, telebanking and similar services",
+     "Telephone-based information services such as directory assistance, customer support helplines, telebanking and similar services 170",
+     "lookup_shorter"
+    ],
+    [
+     "641906",
+     "Activities of non-deposit taking NBFCs (ICC, NBFC- Infrastructure Debt Fund, NBFC-Micro-Finance Institutions, NBFC-Non-Operating Financial Holding Companies, HFC, Standalone Primary Dealers)",
+     "Activities of non-deposit taking NBFCs (ICC, NBFC- Infrastructure       Debt    Fund,     NBFC-Micro-Finance Institutions, NBFC-Non-Operating Financial Holding Companies, HFC, Standalone Primary Dealers) 171",
+     "lookup_shorter"
+    ],
+    [
+     "642202",
+     "Activities of Brass Plate Companies i.e., units that are owned (directly or indirectly) by a non-resident unit, of which large part of the balance sheet consists of claims and liabilities towards non-resident units, and that have",
+     "Activities of Brass Plate Companies i.e., units that are owned (directly or indirectly) by a non-resident unit, of which large part of the balance sheet consists of claims and liabilities towards non-resident units, and that have 172 few or no employees and little or no physical presence in the jurisdiction of incorporation",
+     "lookup_shorter"
+    ],
+    [
+     "651203",
+     "Activities of providing insurance for motor vehicles,",
+     "Activities of providing insurance for motor vehicles, 176",
+     "lookup_shorter"
+    ],
+    [
+     "661101",
+     "Administration of Commodity contracts exchanges, futures commodity contracts exchanges, securities exchanges, stock exchanges, and stock or commodity options exchanges.",
+     "Administration of Commodity contracts exchanges, futures commodity contracts exchanges, securities exchanges, stock exchanges, and stock or commodity options exchanges. 177",
+     "lookup_shorter"
+    ],
+    [
+     "661299",
+     "Other securities and commodity contracts brokerage",
+     "Other securities and commodity contracts brokerage n.e.c., including trade and brokerage of crypto assets with liabilities",
+     "lookup_shorter"
+    ],
+    [
+     "661901",
+     "Financial transaction processing and settlement activities, including digital (or internet-based) payment provision and settlement activities for credit card transactions (payment gateways)",
+     "Financial transaction processing and settlement activities, including digital (or internet-based) payment provision and settlement activities for credit card transactions (payment gateways) 178",
+     "lookup_shorter"
+    ],
+    [
+     "662200",
+     "Activities of insurance agents and brokers (insurance intermediaries) involved in selling, negotiating, or soliciting annuities, as well as insurance and reinsurance policies.",
+     "Activities of insurance agents and brokers (insurance intermediaries) involved in selling, negotiating, or soliciting annuities, as well as insurance and reinsurance policies. 179",
+     "lookup_shorter"
+    ],
+    [
+     "681003",
+     "Renting and operating of exhibition halls, banquet halls and similar spaces",
+     "Renting and operating of exhibition halls, banquet halls and similar spaces 180",
+     "lookup_shorter"
+    ],
+    [
+     "682902",
+     "Management of real estate such as property management of real estate or dwellings in joint ownership (mostly done on a fee or contract basis)",
+     "Management of real estate such as property management of real estate or dwellings in joint ownership (mostly done on a fee or contract basis) 181",
+     "lookup_shorter"
+    ],
+    [
+     "701000",
+     "Activities of overseeing, managing, exercising operational control and decision-making role of the enterprise or enterprise group acting as head office",
+     "Activities of overseeing, managing, exercising operational control and decision-making role of the enterprise or enterprise group acting as head office 182",
+     "lookup_shorter"
+    ],
+    [
+     "712099",
+     "Other technical testing and analysis services n.e.c.",
+     "Other technical testing and analysis services n.e.c. 184",
+     "lookup_shorter"
+    ],
+    [
+     "7430",
+     "Translation and interpretation activities",
+     "Translation and interpretation activities 187",
+     "lookup_shorter"
+    ],
+    [
+     "749",
+     "Other professional, scientific and technical activities",
+     "Other professional, scientific and technical activities n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "749199",
+     "Other patent brokering and marketing service activities",
+     "Other patent brokering and marketing service activities n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "749999",
+     "Other professional, scientific and technical activities",
+     "Other professional, scientific and technical activities n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "773005",
+     "Renting and operational leasing of land-transport equipment (Excluding motor vehicles and motorcycles) such as railroad vehicles, without drivers",
+     "Renting and operational leasing of land-transport equipment (Excluding motor vehicles and motorcycles) such as railroad vehicles, without drivers 191",
+     "lookup_shorter"
+    ],
+    [
+     "8210",
+     "Office administrative and support activities",
+     "Office administrative and support activities 197",
+     "lookup_shorter"
+    ],
+    [
+     "8412",
+     "Regulation of the activities of providing health care, education, cultural services and other social services, excluding social security and environment",
+     "Regulation of the activities of providing health care, education, cultural services and other social services, excluding social security and environment 202",
+     "lookup_shorter"
+    ],
+    [
+     "855102",
+     "Activities of providing Yoga, Meditation and similar instructions",
+     "Activities of providing Yoga, Meditation and similar instructions 207",
+     "lookup_shorter"
+    ],
+    [
+     "855901",
+     "Activities of providing academic tutoring including through digital platforms",
+     "Activities of providing academic tutoring including through digital platforms 208",
+     "lookup_shorter"
+    ],
+    [
+     "861003",
+     "Orthopaedic hospitals with inpatient services",
+     "Orthopaedic hospitals with inpatient services 209",
+     "lookup_shorter"
+    ],
+    [
+     "862006",
+     "Activities of Ayurveda practitioners",
+     "Activities of Ayurveda practitioners 210",
+     "lookup_shorter"
+    ],
+    [
+     "869904",
+     "Activities of nurses/compounders, midwives (excluding Ayush nurses)",
+     "Activities of nurses/compounders, midwives (excluding Ayush nurses) 211",
+     "lookup_shorter"
+    ],
+    [
+     "871002",
+     "Convalescent homes, other than mental health and substance abuse facilities without the supervision of a medical doctor",
+     "Convalescent homes, other than mental health and substance abuse facilities without the supervision of a medical doctor 212",
+     "lookup_shorter"
+    ],
+    [
+     "873001",
+     "Assisted-living facilities for older persons",
+     "Assisted-living facilities for older persons 213",
+     "lookup_shorter"
+    ],
+    [
+     "889007",
+     "Day facilities for the homeless and other socially weak groups",
+     "Day facilities for the homeless and other socially weak groups 215",
+     "lookup_shorter"
+    ],
+    [
+     "889099",
+     "Other social work activities without accommodation",
+     "Other social work activities without accommodation n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "9112",
+     "Archive activities Archive activities include the activities carried out by archival services of all types, with a view to building, storing, classifying, physical or digital archive collections and communicating them to the general public or to a particular category of users",
+     "Archive activities Archive activities include the activities carried out by archival services of all types, with a view to building, storing, classifying, physical or digital archive collections and communicating them to the general public or to a",
+     "ref_shorter"
+    ],
+    [
+     "913",
+     "Conservation, restoration and other support activities for cultural heritage",
+     "Conservation, restoration and other support activities for cultural heritage 219",
+     "lookup_shorter"
+    ],
+    [
+     "920002",
+     "Activities of casinos",
+     "Activities of casinos 220",
+     "lookup_shorter"
+    ],
+    [
+     "931199",
+     "Other activities related to operation of sports facilities",
+     "Other activities related to operation of sports facilities n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "9319",
+     "Other sports activities",
+     "Other sports activities 221",
+     "lookup_shorter"
+    ],
+    [
+     "941299",
+     "Activities of other organisations that chiefly focus on a particular scholarly discipline or professional or technical field, n.e.c.",
+     "Activities of other organisations that chiefly focus on a technical field, n.e.c.",
+     "substantive"
+    ],
+    [
+     "949903",
+     "Activities of social, cultural, recreational, and fraternity associations such as Rotary, youth clubs, hobby groups, veterans associations",
+     "Activities of social, cultural, recreational, and fraternity associations such as Rotary, youth clubs, hobby groups, veterans associations 225",
+     "lookup_shorter"
+    ],
+    [
+     "9540",
+     "Intermediation service activities for repair and maintenance of computers, personal and household goods, and motor vehicles and motorcycles",
+     "Intermediation service activities for repair and maintenance of computers, personal and household goods, and motor vehicles and motorcycles 227",
+     "lookup_shorter"
+    ],
+    [
+     "961099",
+     "Washing and cleaning of other textile and fur products,",
+     "Washing and cleaning of other textile and fur products, n.e.c.",
+     "lookup_shorter"
+    ],
+    [
+     "969005",
+     "Activities of drivers",
+     "Activities of drivers 229",
+     "lookup_shorter"
+    ],
+    [
+     "969007",
+     "Activities of organisers for private events (except funerals), such as wedding planners, organisers of birthday parties, bachelor parties and bachelorette parties, anniversary celebrations",
+     "Activities of organisers for private events (except funerals), such as wedding planners, organisers of birthday parties, bachelor parties and bachelorette",
+     "ref_shorter"
+    ],
+    [
+     "990000",
+     "Activities of extraterritorial organizations and bodies",
+     "Activities of extraterritorial organizations and bodies 231",
+     "lookup_shorter"
+    ]
+   ],
+   "section_mismatch": []
+  }
+ }
+}
