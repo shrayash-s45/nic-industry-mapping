@@ -1,0 +1,5 @@
+.DS_Store
+# scratch / temp validation artifacts
+_work/*.png
+_work/_*.js
+_work/_preview.html
